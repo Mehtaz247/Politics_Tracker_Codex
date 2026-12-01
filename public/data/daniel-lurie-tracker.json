@@ -4,7 +4,7 @@
     "role": "Mayor of San Francisco",
     "jurisdiction": "San Francisco, California",
     "trackingSince": "2025-01-08",
-    "lastUpdated": "2026-11-28T07:58:40.289Z",
+    "lastUpdated": "2026-12-01T16:13:31.439Z",
     "trackingMode": "balanced",
     "dataPolicy": "Uses balanced source collection plus public San Francisco datasets only. No approval ratings and no fabricated metric, status, or progress values."
   },
@@ -569,6 +569,20 @@
       "confidence": 0.9,
       "excerpt": "news Mayor Lurie, Supervisor Fielder Outline Plan for $12 Million Investment in Safer Mission Corridor, BART Plazas Office of the Mayor New Philanthropic and State Funding Will Expand Ambassadors, Add Lighting and Safety Technology, Support Families at Marshall Elementary; City Adding SFPD Officers and Sheriffs at Night Around BART Plazas, Supported by New CHP Deployment; Builds on Mayor Lurie’s Work to Keep San Franciscans Safe, Improve Conditions Throughout Mission District November 6, 2026 SAN FRANCISCO – Mayor Daniel Lurie and District 9 Supervisor Jackie Fielder today outlined plans to invest $12.25 million in new philanthropic and state funding to create more welcoming public spaces, strengthen public safety, and support families, residents, and businesses around 16th and 24th streets in the Mission District. The funding—which includes $9.25 million from Crankstart and $3 million secured in the state budget—will build on the city’s multi-agency effort to improve conditions in the corridor by expanding ambassador coverage, supporting students and families at Marshall Elementary School, and adding lighting and public safety technology to the BART plazas and surrounding areas. Plans for this new investment build on Mayor Lurie’s work to improve public safety near the Mission BART plazas and across the city. Mayor Lurie launched a new San Francisco Police Department (SFPD) and Public Works enforcement program to disrupt the stolen-goods and drug markets in the Mission and is bringing recurring cultural programming and community activations to both plazas. In Mayor Lurie’s first year in office, crime citywide dropped nearly 30%, as his Rebuilding the Ranks plan drives toward full police and sheriff staffing, with SFPD seeing its first staffing increase in years and...",
       "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-unveils-new-office-of-management-and-budget-continuing-work-to-deliv",
+      "title": "Mayor Lurie Unveils New Office of Management and Budget, Continuing Work to Deliver Effective, Responsive Services for San Franciscans - SF.gov",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdC1zSTdpb2lJV3A5S0tncXBGeS1ZQW4xajhaR2RlRXBmREZ0MmRyQk9aR2ZvUGczejV0dDUzVGpJQzlqUG9KNTVyZFByTUQ1SmZmaFI4ZV9mOWVaX0pZRlRscFFuVWpEV29SYUV3UF9PTlJiLXFieHI3RnBUMXE3X3ZwQ0RDNkdfTWZKb0pPaEhfUkpHSkVLTkxOWDJ1TEFiWmNfaVVuU3oxLWlmdDdROWYxRVRZTnVCcDhHRGx2LVVKaDR0NS1KZHBZMV90QUktNmt3Q2NzdDBYZXFmMVRsUndxOGdXTVhTbUZMOA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdC1zSTdpb2lJV3A5S0tncXBGeS1ZQW4xajhaR2RlRXBmREZ0MmRyQk9aR2ZvUGczejV0dDUzVGpJQzlqUG9KNTVyZFByTUQ1SmZmaFI4ZV9mOWVaX0pZRlRscFFuVWpEV29SYUV3UF9PTlJiLXFieHI3RnBUMXE3X3ZwQ0RDNkdfTWZKb0pPaEhfUkpHSkVLTkxOWDJ1TEFiWmNfaVVuU3oxLWlmdDdROWYxRVRZTnVCcDhHRGx2LVVKaDR0NS1KZHBZMV90QUktNmt3Q2NzdDBYZXFmMVRsUndxOGdXTVhTbUZMOA?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-11-05",
+      "topic": "economy",
+      "summary": "Mayor Lurie Unveils New Office of Management and Budget, Continuing Work to Deliver Effective, Responsive Services for San Franciscans SF.gov",
+      "confidence": 0.78,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
     },
     {
       "id": "mayor-lurie-unveils-new-office-of-management-and-budget-continuing-work-to-deliv",
@@ -1627,21 +1641,6 @@
       "topic": "city_government",
       "summary": "Lurie signed $16.9 billion budget passed unanimously by Board of Supervisors, closing $642 million deficit and reducing structural deficit by $300 million. Budget strengthens safety net amid federal healthcare cuts, maintains LGBTQ+ services, HIV/AIDS support, and invests in drug treatment with accountability for results.",
       "confidence": 0.9
-    },
-    {
-      "id": "mayor-lurie-takes-major-step-to-improve-public-safety-kicks-off-new-phase-of-fir",
-      "title": "Mayor Lurie Takes Major Step to Improve Public Safety, Kicks Off New Phase of First-In-The-State Automated Speed Camera Program",
-      "sourceType": "official",
-      "url": "https://www.sf.gov/news-mayor-lurie-takes-major-step-to-improve-public-safety-kicks-off-new-phase-of-first-in-the-state-automated-speed-camera-program",
-      "discoveryUrl": "https://www.sf.gov/news-mayor-lurie-takes-major-step-to-improve-public-safety-kicks-off-new-phase-of-first-in-the-state-automated-speed-camera-program",
-      "discoverySource": "Anthropic web search",
-      "publisher": "SF.gov",
-      "publishedAt": "2026-08-04",
-      "topic": "public_safety",
-      "summary": "San Francisco became the first city in California to implement automated speed camera enforcement at 33 intersections. During the warning period, cameras showed positive results with Fulton Street seeing a 63% decrease in speeding events and Geneva Avenue seeing a 45% decrease.",
-      "confidence": 0.9,
-      "scrapeStatus": "fetch_failed",
-      "scrapeError": "page returned bot verification challenge"
     }
   ],
   "promises": [
@@ -1988,7 +1987,7 @@
         "san-francisco-doubles-affordable-housing-fund-to-125m-annually-2026-05-19"
       ],
       "aiConfidence": 0.88,
-      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 302 versus baseline 696.",
+      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 303 versus baseline 696.",
       "reviewStatus": "approved",
       "linkedMetricIds": [
         "housing-units-proposed-in-issued-permits"
@@ -2120,7 +2119,7 @@
       "observations": [],
       "datasetId": "vw6y-z8j6",
       "methodology": "DataSF 311 Cases filtered to service_name = Encampments",
-      "lastRefreshed": "2026-11-28T07:58:40.232Z"
+      "lastRefreshed": "2026-12-01T16:13:31.303Z"
     },
     {
       "id": "homeless-shelter-waitlist",
@@ -2139,7 +2138,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "Needs a verified recurring public HSH shelter/waitlist dataset with stable API fields",
-      "lastRefreshed": "2026-11-28T07:58:40.232Z"
+      "lastRefreshed": "2026-12-01T16:13:31.303Z"
     },
     {
       "id": "overdose-related-911-responses",
@@ -2216,7 +2215,7 @@
       ],
       "status": "active",
       "methodology": "DataSF Overdose-Related 911 Responses by Emergency Medical Services",
-      "lastRefreshed": "2026-11-28T07:58:40.232Z",
+      "lastRefreshed": "2026-12-01T16:13:31.303Z",
       "evidenceSourceIds": [
         "datasf-overdose-related-911-responses"
       ]
@@ -2267,7 +2266,7 @@
       ],
       "datasetId": "ubf6-e57x",
       "methodology": "DataSF San Francisco Department of Public Health Substance Use Services",
-      "lastRefreshed": "2026-11-28T07:58:40.232Z"
+      "lastRefreshed": "2026-12-01T16:13:31.303Z"
     },
     {
       "id": "housing-permits-issued",
@@ -2282,7 +2281,7 @@
       ],
       "status": "active",
       "baseline": 1422,
-      "latest": 677,
+      "latest": 715,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2374,12 +2373,12 @@
         },
         {
           "date": "2026-11-01",
-          "value": 677
+          "value": 715
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits, deduplicated by permit_number for issued residential proposed_use records",
-      "lastRefreshed": "2026-11-28T07:58:40.232Z"
+      "lastRefreshed": "2026-12-01T16:13:31.303Z"
     },
     {
       "id": "housing-units-proposed-in-issued-permits",
@@ -2394,7 +2393,7 @@
       ],
       "status": "active",
       "baseline": 696,
-      "latest": 302,
+      "latest": 303,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2486,12 +2485,12 @@
         },
         {
           "date": "2026-11-01",
-          "value": 302
+          "value": 303
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits proposed_units minus existing_units for issued residential permits, deduplicated by permit_number",
-      "lastRefreshed": "2026-11-28T07:58:40.232Z"
+      "lastRefreshed": "2026-12-01T16:13:31.303Z"
     },
     {
       "id": "downtown-office-vacancy-rate",
@@ -2510,7 +2509,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "SF.gov Office Vacancy Rate identifies a public downtown recovery indicator, but its stable DataSF API endpoint still needs schema verification",
-      "lastRefreshed": "2026-11-28T07:58:40.232Z"
+      "lastRefreshed": "2026-12-01T16:13:31.303Z"
     }
   ],
   "topics": [
