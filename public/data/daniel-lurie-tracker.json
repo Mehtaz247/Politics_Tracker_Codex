@@ -4,7 +4,7 @@
     "role": "Mayor of San Francisco",
     "jurisdiction": "San Francisco, California",
     "trackingSince": "2025-01-08",
-    "lastUpdated": "2026-12-01T16:13:31.439Z",
+    "lastUpdated": "2026-12-04T13:27:17.070Z",
     "trackingMode": "balanced",
     "dataPolicy": "Uses balanced source collection plus public San Francisco datasets only. No approval ratings and no fabricated metric, status, or progress values."
   },
@@ -239,6 +239,21 @@
       "summary": "Explore our comprehensive climate policy focused on sustainability, clean energy, and environmental justice. Join us in the fight against climate change today!",
       "confidence": 0.94,
       "excerpt": "English 繁体中文 简体中文 Downtown Climate Innovation Hub Accelerate SF’s Recovery & Lead a Clean Energy Revolution At a Glance Maintain safe and clean streets as the foundation of downtown’s recovery. Incentivize cleantech industries to locate in vacant office space downtown. Leverage our lead in artificial intelligence to accelerate a cleantech revolution. Restore San Francisco's leadership in the fight against climate change. The Details The cleantech revolution is coming, and I will ensure it happens in San Francisco. Our downtown area is experiencing a slow recovery with a record-breaking 37% office vacancy rate . Experts predict a full recovery could take decades, if it happens at all. This impacts everything from city tax revenues to the vitality of small businesses and public safety. It’s a sad reality that San Francisco has 35 million square feet of available office space—the equivalent of 22 Salesforce Towers. We’ve experienced one of the slowest recoveries of any major city in the country. But this also presents an opportunity. We Can Make San Francisco a Global Leader in Clean Technology My administration will incentivize cleantech industries to occupy our vacant office spaces. We will create a Climate Innovation Hub by : Lowering Business Taxes: I will reduce business taxes on cleantech companies. A measure likely to be on the November ballot, which I support, will be one important step toward doing this by providing an estimated 59% tax decrease. Fast-Tracking Permitting: Fast lane-permitting for tenant improvements will lessen the time and cost associated with getting businesses up and running. Experts say my My City Hall Accountability Plan will lessen the time it takes to get a building permit by four months. I will make that even faster for new and expandin...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "lurie-names-new-head-of-public-utilities-commission-as-herrera-retires-2026-12-0",
+      "title": "Lurie Names New Head of Public Utilities Commission as Herrera Retires",
+      "sourceType": "news",
+      "url": "https://sfist.com/2026/12/03/lurie-names-new-head-of-public-utilities-commission-as-herrera-retires/",
+      "discoveryUrl": "https://sfist.com/rss/",
+      "discoverySource": "SFist",
+      "publisher": "SFist",
+      "publishedAt": "2026-12-03",
+      "topic": "economy",
+      "summary": "Ahead of the planned, end-of-year departure of City Hall veteran Dennis Herrera, Mayor Daniel Lurie has named a new general manager of the SF Public Utilities Commission.",
+      "confidence": 0.8,
+      "excerpt": "SF Politics Lurie Names New Head of Public Utilities Commission as Herrera Retires By Jay Barmann • December 3, 2026 · 1:27 PM PST • 2 min read Photo via SF Mayor's Office X Facebook Copy link Ahead of the planned, end-of-year departure of City Hall veteran Dennis Herrera, Mayor Daniel Lurie has named a new general manager of the SF Public Utilities Commission. Dennis Herrera, the former City Attorney who became general manager of the SFPUC in the wake of a scandal at City Hall under Mayor London Breed's tenure, announced his retirement from public service back in June. And on Thursday, Mayor Daniel Lurie named his replacement, Rachel Peterson, who has spent 15 years at the California Public Utilities Commission, most recently as its executive director. Peterson said in a statement that she was \"deeply honored\" to be taking the job, and said, \"My vision is to continue operating the SFPUC’s enterprises at this standard of excellence, and at the same time get to work on today’s challenges: affordability and the impacts of climate change.\" Peterson takes the job amidst an El Niño winter season in which SF's stormwater system is already being put to the test — and has arguably already failed — which Mayor Lurie acknowledged in his announcement. \"As rising costs and severe weather put pressure on our residents and infrastructure, Rachel brings experience from years at the CPUC and the commitment as a longtime San Franciscan to deliver for our families and small businesses,” Lurie said. “I am confident she will help us make progress in keeping costs down while strengthening the resilience of the systems San Franciscans depend on.\" Herrera gave a statement on the hiring saying, \"I can think of no one better for the job. Her depth of experience in the California utility sect...",
       "scrapeStatus": "scraped"
     },
     {
@@ -1377,6 +1392,21 @@
       "scrapeStatus": "scraped"
     },
     {
+      "id": "san-francisco-mayor-daniel-lurie-declares-rent-emergency-amid-rising-costs-abc7-",
+      "title": "San Francisco Mayor Daniel Lurie declares rent emergency amid rising costs - ABC7 Bay Area",
+      "sourceType": "news",
+      "url": "https://www.google-analytics.com/analytics.js",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWZldENKczR6TGQtN01lVjAwX29nbmtEVW90WHB6OU5rY19ZMWI1d2dPcDJ0UDJQTjhwdUwxVDBqbFJFTDcxRXJvaGlJYmNacjZHWTNIa3Q0TGlOdUIybGRlUzhJbWxpdUswWmFWVi0teFpZeUpFb1BHbWhUN3VBN2pLb2ZxaWZwNXh5cFA4czFGSHpmWjExWG5ocjItaHJ4cEd6dHlMX1VaU2dsQnhJ0gG0AUFVX3lxTE1RM0FJYTNZWDRHWFp2Wjk2N2psQkt2eWdsYVlKd3FiVHc5YVZEb0RaZHN3dmdEZXFlbENLVEZTSEVVd2FwN0tpdTN4OFdaT05aNjI2NHR2UFZJTEpJM3h2ZGNjTHRmQjBnZ3V6TVY0YmJTMVpMcnJtRlNBcm1TUkhpUHNfSjk2SWRQSXNYNG5tZHJiZC04MmdvTXpyODQ1WnJNNW5hU2VjTVltWFhJSlBRZkFMQw?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-09-11",
+      "topic": "housing",
+      "summary": "(function(){var aa=function(a){var b=0;return function(){return b >4);g!==64&&(c+=String.fromCharCode(f >2),h!==64&&(c+=String.fromCharCode(g =0&&(a[a.length-1]=\"\");a=a.join(\"/\");break;case \"query\":a=a.search.replace(\"?\",\"\");break;case \"extension\":a=a.pathname.split(\".\");a=a.length>1?a[a.length-1]:\"\";a=a.split(\"/\")[0];break;case \"fragment\":a=a.hash.replace(\"#\",\"\");break;default:a=a&&a.href}return a}function L(a){retu",
+      "confidence": 0.8,
+      "resolvedFrom": "google_news",
+      "excerpt": "(function(){var aa=function(a){var b=0;return function(){return b >4);g!==64&&(c+=String.fromCharCode(f >2),h!==64&&(c+=String.fromCharCode(g =0&&(a[a.length-1]=\"\");a=a.join(\"/\");break;case \"query\":a=a.search.replace(\"?\",\"\");break;case \"extension\":a=a.pathname.split(\".\");a=a.length>1?a[a.length-1]:\"\";a=a.split(\"/\")[0];break;case \"fragment\":a=a.hash.replace(\"#\",\"\");break;default:a=a&&a.href}return a}function L(a){return a?a.replace(\":\",\"\").toLowerCase():\"\"}var N={},O=0; function P(a){var b=N[a];if(!b){b=E.createElement(\"a\");a&&(b.href=a);var c=b.pathname;c[0]!==\"/\"&&(a||y(1),c=\"/\"+c);var d=b.hostname.replace(J,\"\");b={href:b.href,protocol:b.protocol,host:b.host,hostname:d,pathname:c,search:b.search,hash:b.hash,port:b.port};O =0||l&&h[k].indexOf(m)>=0){h=!0;break a}h=!1}h&&(h=g.placement,h===void 0&&(h=g.fragment?2:1),h===b&&z(e,g.callback()))}return e}function S(){var a=G(),b=a.gl;b&&b.decorators||(b={decorators:[]},a.gl=b);return b};var V=[];function W(a){return V[a]===void 0?!1:V[a]};var ja=/(.*?)\\*(.*?)\\*(.*)/,ka=/([^?#]+)(\\?[^#]*)?(#.*)?/;function X(a){if(a=ka.exec(a))return{g:a[1],query:a[2],fragment:a[3]}}function Y(a){return new RegExp(\"(.*?)(^|&)\"+a+\"=([^&]*)&?(.*)\")} function Z(a){var b=[],c;for(c in a)if(a.hasOwnProperty(c)){var d=a[c];if(d!==void 0&&d===d&&d!==null&&d.toString()!==\"[object Object]\"){b.push(c);var e=b,f=e.push;d=String(d);t=t||u();w=w||r();for(var g=[],h=0;h >2;k=(k&3) >4;n=(n&15) >6;v&=63;l||(v=64,m||(n=64));g.push(t[ta],t[k],t[n],t[v])}f.call(e,g.join(\"\"))}}a=b.join(\"*\");return[\"1\",la(a),a].join(\"*\")} function la(a,b){a=[F.userAgent,(new Date).getTimezoneOffset(),F.userLanguage||F.language,Math.floor((new Date(Date.now())).getTime()/60/1E3)-(b===void 0?0:b),a].join(\"*\");if(!(b=Q)){b=Array(256);for(var c=0;c >>1^3988292384:d>>>1;b[c]=d}}Q=b;...",
+      "scrapeStatus": "scraped"
+    },
+    {
       "id": "mayor-lurie-endorses-manny-yekutiel-theo-ellington-in-s-f-supervisor-races-2026-",
       "title": "Mayor Lurie endorses Manny Yekutiel, Theo Ellington in S.F. supervisor races",
       "sourceType": "news",
@@ -1613,34 +1643,6 @@
       "confidence": 0.9,
       "excerpt": "To meet a state mandate, San Francisco needs to plan for 46,000 additional units of affordable housing by 2031. Every single one of those units is going to cost money. And where that money will come from is the subject of endless debate. Recent discussion has focused on transfer taxes , which property owners pay when they sell or transfer ownership. In 2020, voters passed a measure to double transfer taxes on sales greater than $10 million, with the extra revenue to be directed toward affordable housing. But that intention wasn’t legally binding, and the revenue went into the general fund, meaning it goes toward a range of city services. Now, a coalition of advocates has put Proposition I on the November ballot to formally dedicate revenue from transfer taxes — about $120 million each year — to affordable housing. City departments currently enjoying funding from transfer tax revenue are, no surprise, not enthused. Police and firefighter unions and Mayor Daniel Lurie have come out against Prop. I , arguing that it takes money away from public safety. “The measure is unlikely to lead to new affordable housing and would carve a massive, permanent hole in the city’s general fund — the same fund that pays the firefighters, paramedics, and police officers who respond when San Franciscans call 911,” the unions said. They encourage voters to vote no on I and yes on Proposition C, Supervisor Myrna Melgar’s Housing Trust Fund Expansion Act, which would be funded by property taxes. The release characterized the measure as writing a “blank check to nonprofits” and argued that the city needs money to recruit first responders. “Every dollar this measure takes away is a dollar that can’t staff a firehouse, run an ambulance, or answer a 911 call,” said Sam Gebler, president of San F...",
       "scrapeStatus": "scraped"
-    },
-    {
-      "id": "will-mayor-lurie-s-coattails-remain-long-in-november-2026-08-10",
-      "title": "Will Mayor Lurie's coattails remain long in November?",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/08/daniel-lurie-san-francisco-muni-bart-charter-amendemnt/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-08-10",
-      "topic": "economy",
-      "summary": "S.F. Mayor Lurie is giving voters discordant messages heading into the next election. But he's popular enough that it may not matter.",
-      "confidence": 0.82,
-      "excerpt": "In June, we noted that Mayor Daniel Lurie’s Brunello Cucinelli outerwear did not come equipped with much in the way of coattails. The question on the eve of June’s primary election was: What about his metaphorical coattails? It turns out he had them: Voters gave Lurie everything he could’ve asked for, by gaudy margins to boot. If the mayor chooses to match his literal coattails to his metaphorical ones, he’d film his next Instagram video decked out like Arturo Toscanini . (Of note: Lurie’s actual jacket of choice at Outside Lands would appear to be this &#8220;sherpa-lined&#8221; overshirt from Yves Saint Laurent; what goes with Charli XCX better than YSL?). San Franciscans began reporting happy thoughts on the trajectory of the city to pollsters nanoseconds after Lurie sent London Breed into private life, and continue to do so. San Francisco remains a place with problems to solve, but the right-track wrong-track numbers are the best city politicos have ever seen. Lurie’s appeal is not hard to fathom: He’s an earnest and likable guy promoting “common sense” approaches to problems, and he has vast wealth (and access to others’ vast wealth) with which to spread his earnest and likable messaging . As such, Lurie’s pitch to voters is also not hard to fathom: It’s the Tom Cruise Help me help you and Sledge Hammer’s Trust me — I know what I’m doing . This is working and, logically, will continue to be deployed until it doesn’t. We have an election coming in November and, among other contests, Lurie has signature-gathered three charter-reform measures onto the ballot to consolidate and centralize mayoral power. These are promoted as “common-sense” reforms but were also boosted by $8.6 million (and counting) from the city’s wealthiest individuals and businesses. “San Francis...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-signs-balanced-budget-strengthening-san-francisco-s-social-safety-ne",
-      "title": "Mayor Lurie Signs Balanced Budget Strengthening San Francisco's Social Safety Net, Advancing City's Economic Recovery",
-      "sourceType": "official",
-      "url": "https://www.sf.gov/news-mayor-lurie-signs-balanced-budge-strengthening-san-franciscos-social-safety-net-advancing-citys-economic-recover",
-      "discoveryUrl": "https://www.sf.gov/news-mayor-lurie-signs-balanced-budge-strengthening-san-franciscos-social-safety-net-advancing-citys-economic-recover",
-      "discoverySource": "Anthropic web search",
-      "publisher": "City of San Francisco",
-      "publishedAt": "2026-08-07",
-      "topic": "city_government",
-      "summary": "Lurie signed $16.9 billion budget passed unanimously by Board of Supervisors, closing $642 million deficit and reducing structural deficit by $300 million. Budget strengthens safety net amid federal healthcare cuts, maintains LGBTQ+ services, HIV/AIDS support, and invests in drug treatment with accountability for results.",
-      "confidence": 0.9
     }
   ],
   "promises": [
@@ -1987,7 +1989,7 @@
         "san-francisco-doubles-affordable-housing-fund-to-125m-annually-2026-05-19"
       ],
       "aiConfidence": 0.88,
-      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 303 versus baseline 696.",
+      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 1 versus baseline 696.",
       "reviewStatus": "approved",
       "linkedMetricIds": [
         "housing-units-proposed-in-issued-permits"
@@ -2119,7 +2121,7 @@
       "observations": [],
       "datasetId": "vw6y-z8j6",
       "methodology": "DataSF 311 Cases filtered to service_name = Encampments",
-      "lastRefreshed": "2026-12-01T16:13:31.303Z"
+      "lastRefreshed": "2026-12-04T13:27:16.949Z"
     },
     {
       "id": "homeless-shelter-waitlist",
@@ -2138,7 +2140,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "Needs a verified recurring public HSH shelter/waitlist dataset with stable API fields",
-      "lastRefreshed": "2026-12-01T16:13:31.303Z"
+      "lastRefreshed": "2026-12-04T13:27:16.949Z"
     },
     {
       "id": "overdose-related-911-responses",
@@ -2215,7 +2217,7 @@
       ],
       "status": "active",
       "methodology": "DataSF Overdose-Related 911 Responses by Emergency Medical Services",
-      "lastRefreshed": "2026-12-01T16:13:31.303Z",
+      "lastRefreshed": "2026-12-04T13:27:16.949Z",
       "evidenceSourceIds": [
         "datasf-overdose-related-911-responses"
       ]
@@ -2266,7 +2268,7 @@
       ],
       "datasetId": "ubf6-e57x",
       "methodology": "DataSF San Francisco Department of Public Health Substance Use Services",
-      "lastRefreshed": "2026-12-01T16:13:31.303Z"
+      "lastRefreshed": "2026-12-04T13:27:16.949Z"
     },
     {
       "id": "housing-permits-issued",
@@ -2281,7 +2283,7 @@
       ],
       "status": "active",
       "baseline": 1422,
-      "latest": 715,
+      "latest": 90,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2373,12 +2375,16 @@
         },
         {
           "date": "2026-11-01",
-          "value": 715
+          "value": 714
+        },
+        {
+          "date": "2026-12-01",
+          "value": 90
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits, deduplicated by permit_number for issued residential proposed_use records",
-      "lastRefreshed": "2026-12-01T16:13:31.303Z"
+      "lastRefreshed": "2026-12-04T13:27:16.949Z"
     },
     {
       "id": "housing-units-proposed-in-issued-permits",
@@ -2393,7 +2399,7 @@
       ],
       "status": "active",
       "baseline": 696,
-      "latest": 303,
+      "latest": 1,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2486,11 +2492,15 @@
         {
           "date": "2026-11-01",
           "value": 303
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits proposed_units minus existing_units for issued residential permits, deduplicated by permit_number",
-      "lastRefreshed": "2026-12-01T16:13:31.303Z"
+      "lastRefreshed": "2026-12-04T13:27:16.949Z"
     },
     {
       "id": "downtown-office-vacancy-rate",
@@ -2509,7 +2519,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "SF.gov Office Vacancy Rate identifies a public downtown recovery indicator, but its stable DataSF API endpoint still needs schema verification",
-      "lastRefreshed": "2026-12-01T16:13:31.303Z"
+      "lastRefreshed": "2026-12-04T13:27:16.949Z"
     }
   ],
   "topics": [
@@ -2614,17 +2624,6 @@
   ],
   "majorNews": [
     {
-      "id": "mayor-lurie-celebrates-state-funding-to-deliver-more-than-60-affordable-homes-fo",
-      "headline": "Mayor Lurie Celebrates State Funding to Deliver More Than 60 Affordable Homes for Veterans in San Francisco | SF.gov",
-      "url": "https://www.sf.gov/news-mayor-lurie-celebrates-state-funding-to-deliver-more-than-60-affordable-homes-for-veterans-in-san-francisco/",
-      "publishedAt": "2026-11-10",
-      "publisher": "SF.gov",
-      "topic": "homelessness",
-      "whyItMatters": "Nearly $20 Million Will Advance Supportive Housing Project for Homeless and At-Risk Veterans in Heart of San Francisco; Continues Mayor Lurie’s Work to Build Affordable Housing Across City",
-      "sourceId": "mayor-lurie-celebrates-state-funding-to-deliver-more-than-60-affordable-homes-fo",
-      "selectionMethod": "fallback"
-    },
-    {
       "id": "mayor-lurie-expands-city-x27-s-shelter-capacity-to-ensure-san-franciscans-can-sl",
       "headline": "Mayor Lurie Expands City&#x27;s Shelter Capacity to Ensure San Franciscans Can Sleep Inside During El Nino Storm Season | SF.gov",
       "url": "https://www.sf.gov/news-mayor-lurie-expands-citys-shelter-capacity-to-ensure-san-franciscans-can-sleep-inside-during-el-nino-storm-season/",
@@ -2644,6 +2643,17 @@
       "topic": "city_government",
       "whyItMatters": "After putting the proposal on hold amid concerns about the city's budget, Mayor Daniel Lurie and Supervisor Bilal Mahmood are reviving a plan to cut real estate transfer taxes on property sales of $10 million or more.",
       "sourceId": "sf-mayor-daniel-lurie-resurrects-plan-to-cut-taxes-on-big-real-estate-sales-2026",
+      "selectionMethod": "fallback"
+    },
+    {
+      "id": "mayor-lurie-unveils-department-of-planning-and-building-to-build-housing-issue-p",
+      "headline": "Mayor Lurie Unveils Department of Planning and Building to Build Housing, Issue Permits Faster | SF.gov",
+      "url": "https://www.sf.gov/news-mayor-lurie-unveils-department-of-planning-and-building-to-build-housing-issue-permits-faster/",
+      "publishedAt": "2026-11-18",
+      "publisher": "SF.gov",
+      "topic": "economy",
+      "whyItMatters": "Sarah Dennis Phillips to Lead Department With Focus on Getting Housing Built and Small Businesses Open; Action Made Possible by Expected Authority Under Prop. F, With New Structure Providing Clear Lines of Authority and Strengthening Accountability; Builds on Mayor Lurie’s Work Under PermitSF to Speed Up Permitting for New Homes and Small Businesses",
+      "sourceId": "mayor-lurie-unveils-department-of-planning-and-building-to-build-housing-issue-p",
       "selectionMethod": "fallback"
     }
   ],
