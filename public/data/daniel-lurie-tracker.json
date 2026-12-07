@@ -4,7 +4,7 @@
     "role": "Mayor of San Francisco",
     "jurisdiction": "San Francisco, California",
     "trackingSince": "2025-01-08",
-    "lastUpdated": "2026-12-04T13:27:17.070Z",
+    "lastUpdated": "2026-12-07T08:29:09.369Z",
     "trackingMode": "balanced",
     "dataPolicy": "Uses balanced source collection plus public San Francisco datasets only. No approval ratings and no fabricated metric, status, or progress values."
   },
@@ -1989,7 +1989,7 @@
         "san-francisco-doubles-affordable-housing-fund-to-125m-annually-2026-05-19"
       ],
       "aiConfidence": 0.88,
-      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 1 versus baseline 696.",
+      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 188 versus baseline 696.",
       "reviewStatus": "approved",
       "linkedMetricIds": [
         "housing-units-proposed-in-issued-permits"
@@ -2121,7 +2121,7 @@
       "observations": [],
       "datasetId": "vw6y-z8j6",
       "methodology": "DataSF 311 Cases filtered to service_name = Encampments",
-      "lastRefreshed": "2026-12-04T13:27:16.949Z"
+      "lastRefreshed": "2026-12-07T08:29:09.250Z"
     },
     {
       "id": "homeless-shelter-waitlist",
@@ -2140,7 +2140,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "Needs a verified recurring public HSH shelter/waitlist dataset with stable API fields",
-      "lastRefreshed": "2026-12-04T13:27:16.949Z"
+      "lastRefreshed": "2026-12-07T08:29:09.250Z"
     },
     {
       "id": "overdose-related-911-responses",
@@ -2217,7 +2217,7 @@
       ],
       "status": "active",
       "methodology": "DataSF Overdose-Related 911 Responses by Emergency Medical Services",
-      "lastRefreshed": "2026-12-04T13:27:16.949Z",
+      "lastRefreshed": "2026-12-07T08:29:09.250Z",
       "evidenceSourceIds": [
         "datasf-overdose-related-911-responses"
       ]
@@ -2233,42 +2233,13 @@
       "evidenceSourceIds": [
         "datasf-substance-use-services"
       ],
-      "status": "active",
-      "baseline": 55904,
-      "latest": 47660,
-      "observations": [
-        {
-          "date": "2025-01-01",
-          "value": 55904
-        },
-        {
-          "date": "2025-04-01",
-          "value": 46460
-        },
-        {
-          "date": "2025-07-01",
-          "value": 51108
-        },
-        {
-          "date": "2025-10-01",
-          "value": 41664
-        },
-        {
-          "date": "2026-01-01",
-          "value": 56619
-        },
-        {
-          "date": "2026-04-01",
-          "value": 39624
-        },
-        {
-          "date": "2026-07-01",
-          "value": 47660
-        }
-      ],
+      "status": "needs_verified_source",
+      "baseline": null,
+      "latest": null,
+      "observations": [],
       "datasetId": "ubf6-e57x",
       "methodology": "DataSF San Francisco Department of Public Health Substance Use Services",
-      "lastRefreshed": "2026-12-04T13:27:16.949Z"
+      "lastRefreshed": "2026-12-07T08:29:09.250Z"
     },
     {
       "id": "housing-permits-issued",
@@ -2283,7 +2254,7 @@
       ],
       "status": "active",
       "baseline": 1422,
-      "latest": 90,
+      "latest": 152,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2379,12 +2350,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 90
+          "value": 152
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits, deduplicated by permit_number for issued residential proposed_use records",
-      "lastRefreshed": "2026-12-04T13:27:16.949Z"
+      "lastRefreshed": "2026-12-07T08:29:09.250Z"
     },
     {
       "id": "housing-units-proposed-in-issued-permits",
@@ -2399,7 +2370,7 @@
       ],
       "status": "active",
       "baseline": 696,
-      "latest": 1,
+      "latest": 188,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2495,12 +2466,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 1
+          "value": 188
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits proposed_units minus existing_units for issued residential permits, deduplicated by permit_number",
-      "lastRefreshed": "2026-12-04T13:27:16.949Z"
+      "lastRefreshed": "2026-12-07T08:29:09.250Z"
     },
     {
       "id": "downtown-office-vacancy-rate",
@@ -2519,7 +2490,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "SF.gov Office Vacancy Rate identifies a public downtown recovery indicator, but its stable DataSF API endpoint still needs schema verification",
-      "lastRefreshed": "2026-12-04T13:27:16.949Z"
+      "lastRefreshed": "2026-12-07T08:29:09.250Z"
     }
   ],
   "topics": [
@@ -2569,7 +2540,7 @@
       "promiseCount": 5,
       "averageProgress": null,
       "risk": "medium",
-      "insight": "2 Public SF metrics connected; status still requires human review before causal claims."
+      "insight": "1 Public SF metric connected; status still requires human review before causal claims."
     }
   ],
   "connectors": [
