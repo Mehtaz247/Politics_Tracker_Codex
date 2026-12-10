@@ -4,7 +4,7 @@
     "role": "Mayor of San Francisco",
     "jurisdiction": "San Francisco, California",
     "trackingSince": "2025-01-08",
-    "lastUpdated": "2026-12-07T08:29:09.369Z",
+    "lastUpdated": "2026-12-10T14:34:09.823Z",
     "trackingMode": "balanced",
     "dataPolicy": "Uses balanced source collection plus public San Francisco datasets only. No approval ratings and no fabricated metric, status, or progress values."
   },
@@ -242,6 +242,116 @@
       "scrapeStatus": "scraped"
     },
     {
+      "id": "sf-seeks-300-million-in-budget-cuts-as-mayor-pushes-tax-breaks-for-multimillion-",
+      "title": "SF Seeks $300 Million In Budget Cuts as Mayor Pushes Tax Breaks for Multimillion-Dollar Property Deals",
+      "sourceType": "news",
+      "url": "https://sfist.com/2026/12/09/sf-seeks-300-million-in-budget-cuts-as-mayor-pushes-tax-breaks-for-million-dollar-property-deals/",
+      "discoveryUrl": "https://sfist.com/rss/",
+      "discoverySource": "SFist",
+      "publisher": "SFist",
+      "publishedAt": "2026-12-09",
+      "topic": "city_government",
+      "summary": "A software outage delayed a vote on SFs controversial BUILD Act, which would cut taxes on property sales over $10 million, as Mayor Lurie simultaneously asks city departments to cut $300 million in spending over the next two years.",
+      "confidence": 0.78
+    },
+    {
+      "id": "mayor-lurie-delivers-recovery-funding-for-small-businesses-after-november-floodi",
+      "title": "Mayor Lurie Delivers Recovery Funding for Small Businesses After November Flooding, Extends El Nino Emergency Declaration to Help San Franciscans Stay Prepared and Recover | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-delivers-recovery-funding-for-small-businesses-after-november-flooding-extends-el-nino-emergency-declaration-to-help-san-franciscans-stay-prepared-and-recover/",
+      "publishedAt": "2026-12-08",
+      "topic": "homelessness",
+      "summary": "City Will Offer Grants up to $10,000 for Small Businesses Recovering From Storm Impacts, Alongside Streamlined Program With up to $100,000 for Resiliency Preparations; Emergency Declaration 60-Day Extension Gives City Departments Flexibility to Respond to Severe Weather; Builds on Mayor Lurie&#x27;s Work to Strengthen Public Safety and Emergency Preparedness, Support Small Businesses",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie Delivers Recovery Funding for Small Businesses After November Flooding, Extends El Nino Emergency Declaration to Help San Franciscans Stay Prepared and Recover Office of the Mayor City Will Offer Grants up to $10,000 for Small Businesses Recovering From Storm Impacts, Alongside Streamlined Program With up to $100,000 for Resiliency Preparations; Emergency Declaration 60-Day Extension Gives City Departments Flexibility to Respond to Severe Weather; Builds on Mayor Lurie&#x27;s Work to Strengthen Public Safety and Emergency Preparedness, Support Small Businesses December 8, 2026 SAN FRANCISCO – Mayor Daniel Lurie today announced grants of up to $10,000 for small businesses recovering from flooding in November, along with new measures streamlining the city’s program providing up to $100,000 for property owners to make resiliency upgrades ahead of more bad weather expected later this month. As part of the city’s preparations, Mayor Lurie is extending San Francisco’s El Niño emergency declaration by 60 days and expanding it to cover additional storm response, including giving city departments more flexibility to arrange shelter, food, and other essentials necessary to effectively respond to people impacted by El Niño-related hazards. Applications for the new recovery grant funding will open on December 14 through the Office of Economic and Workforce Development (OEWD). This set of recovery and preparation measures builds on Mayor Lurie’s work to keep San Franciscans safe and support the city&#x27;s small businesses. Early in his administration, Mayor Lurie launched “ ReadySF ,” a comprehensive campaign to help residents, workers, and visitors prepare for emergencies, and unlocked funding to revamp the San Francisco Fire Department&#x27;s fleet so the depa...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-introduces-legislation-to-strengthen-seismic-safety-in-buildings-acr",
+      "title": "Mayor Lurie Introduces Legislation to Strengthen Seismic Safety in Buildings Across San Francisco | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-introduces-legislation-to-strengthen-seismic-safety-in-buildings-across-san-francisco/",
+      "publishedAt": "2026-12-08",
+      "topic": "public_safety",
+      "summary": "New Legislation Would Require Valves to Automatically Shut Off Gas After an Earthquake to Help Prevent Devastating Fires; Continues Mayor Lurie’s Work to Support Public Safety and Emergency Preparedness",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie Introduces Legislation to Strengthen Seismic Safety in Buildings Across San Francisco Office of the Mayor New Legislation Would Require Valves to Automatically Shut Off Gas After an Earthquake to Help Prevent Devastating Fires; Continues Mayor Lurie’s Work to Support Public Safety and Emergency Preparedness December 8, 2026 SAN FRANCISCO – Mayor Daniel Lurie and City Administrator Carmen Chu today introduced legislation that would require automatic natural gas shutoff valves in buildings across the city, a low-cost safety measure designed to reduce the risk of devastating fires following a major earthquake. The devices automatically stop the flow of natural gas when they detect significant shaking or unusually high gas flow, helping to protect lives, homes, businesses, and neighborhoods. The new legislation continues Mayor Lurie’s work to improve public safety and strengthen San Francisco&#x27;s emergency preparedness. Mayor Lurie’s 2026 Earthquake Safety and Emergency Response Bond provides essential funding for the city’s disaster preparedness and public safety infrastructure. Early in his administration, he launched “ReadySF,” a comprehensive campaign to help residents, workers, and visitors prepare for emergencies. He also unlocked funding to revamp the San Francisco Fire Department&#x27;s (SFFD) fleet and, earlier this year, declared a local emergency to bolster the city’s El Niño preparedness. “Keeping San Franciscans safe is my top priority, and we have taken important steps to strengthen our emergency response and make sure our city is ready when it matters most. This legislation is the next step,” said Mayor Lurie . “San Francisco knows how devastating earthquakes can be, and it’s our responsibility to be prepared. With this low-cost measure...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-president-mandelman-advance-permanent-home-for-san-francisco-x27-s-l",
+      "title": "Mayor Lurie, President Mandelman Advance Permanent Home for San Francisco&#x27;s LGBTQ+ History Museum | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-president-mandelman-advance-permanent-home-for-san-franciscos-lgbtq-history-museum/",
+      "publishedAt": "2026-12-08",
+      "topic": "homelessness",
+      "summary": "City Reaches Lease Agreement with GLBT Historical Society for Castro Museum, Supported by Local and State Investments; Builds on Mayor Lurie’s Work to Support and Celebrate San Francisco’s LGBTQ+ Community",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie, President Mandelman Advance Permanent Home for San Francisco&#x27;s LGBTQ+ History Museum Office of the Mayor City Reaches Lease Agreement with GLBT Historical Society for Castro Museum, Supported by Local and State Investments; Builds on Mayor Lurie’s Work to Support and Celebrate San Francisco’s LGBTQ+ Community December 8, 2026 SAN FRANCISCO – Mayor Daniel Lurie and Board of Supervisors President Rafael Mandelman today announced an agreement with the GLBT Historical Society to establish a permanent home for the society’s LGBTQ+ history museum at 2282 Market Street in the Castro. The lease and operating agreement, which will be submitted to the Board of Supervisors for approval, provides for an initial seven-year term, with two five-year extension options, for a total of up to 17 years. If the society meets the performance benchmarks outlined in the agreement, it will have the option to purchase the property for $1. The agreement secures a long-term home for the museum on the building’s second floor, providing dedicated space to preserve and share the stories, struggles, triumphs, and contributions of LGBTQ+ communities to the neighborhood that has played a defining role in LGBTQ+ history and culture. The museum’s permanent home advances Mayor Lurie’s work to support and celebrate San Francisco’s LGBTQ+ community. Earlier this year, the mayor signed legislation expanding the landmark designation for the site of the Compton’s Cafeteria Riot, fortifying the city’s recognition of a defining moment in the fight for transgender rights. In this year’s budget, Mayor Lurie maintained funding for LGBTQ+ community-based organizations and services for San Franciscans living with HIV and AIDS , while closing a $642 million deficit driven by hundreds of millio...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-extends-el-ni-o-emergency-opens-500k-fund-for-flood-damage-2026-12-0",
+      "title": "Mayor Lurie extends El Niño emergency, opens $500K fund for flood damage",
+      "sourceType": "news",
+      "url": "https://missionlocal.org/2026/12/el-nino-2026-emergency-extension/",
+      "discoveryUrl": "https://missionlocal.org/feed/",
+      "discoverySource": "Mission Local",
+      "publisher": "Mission Local",
+      "publishedAt": "2026-12-08",
+      "topic": "city_government",
+      "summary": "City announces grant funding, loosened restrictions to help San Franciscans hit by expected rainstorms Mayor Lurie extends El Niño emergency, opens $500K fund for flood damage",
+      "confidence": 0.82
+    },
+    {
+      "id": "mayor-lurie-assemblymember-haney-da-jenkins-announce-bill-to-crack-down-on-misus",
+      "title": "Mayor Lurie, Assemblymember Haney, DA Jenkins Announce Bill to Crack Down on Misuse of Public Safety Camera Data | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-assemblymember-haney-da-jenkins-announce-bill-to-crack-down-on-misuse-of-public-safety-camera-data/",
+      "publishedAt": "2026-12-07",
+      "topic": "public_safety",
+      "summary": "New Legislation Creates Criminal Penalties for Improperly Accessing, Sharing, or Receiving License Plate Reader Data, Requires Training and Regular Audits Statewide; Builds on Mayor Lurie’s Strong Privacy Protections for Public Safety Cameras, Work to Drive Down Crime in San Francisco",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie, Assemblymember Haney, DA Jenkins Announce Bill to Crack Down on Misuse of Public Safety Camera Data Office of the Mayor New Legislation Creates Criminal Penalties for Improperly Accessing, Sharing, or Receiving License Plate Reader Data, Requires Training and Regular Audits Statewide; Builds on Mayor Lurie’s Strong Privacy Protections for Public Safety Cameras, Work to Drive Down Crime in San Francisco December 7, 2026 SAN FRANCISCO – Mayor Daniel Lurie today announced legislation in partnership with Assemblymember Matt Haney and District Attorney Brooke Jenkins to protect San Franciscans from the misuse of sensitive location information collected by automated license plate reader (ALPR) systems. The new legislation would create criminal penalties for law enforcement officers, government employees, and others who improperly access, share, or receive ALPR data. It would also require agencies using the technology to train employees on privacy and civil liberties protections and to regularly audit searches to identify potential misuse. The proposed legislation builds on Mayor Lurie’s strengthened privacy policy for the city’s public safety cameras, which limits the San Francisco Police Department’s (SFPD) investigative searches of license plate reader data to the first 30 days after capture, requires rigorous documentation for searches, and removes the data from the vendor’s platform after 30 days, giving SFPD exclusive control and preventing external access. Those changes protect people’s privacy while keeping San Franciscans and visitors safe, advancing the mayor’s work to drive down crime. In Mayor Lurie’s first year in office, citywide crime dropped nearly 30%, and homicides reached their lowest level since 1954 . His Rebuilding the Ranks plan is d...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-takes-next-step-to-support-san-francisco-babies-and-families-expandi",
+      "title": "Mayor Lurie Takes Next Step to Support San Francisco Babies and Families, Expanding Access to Care and Resources for New Parents | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-takes-next-step-to-support-san-francisco-babies-and-families-expanding-access-to-care-and-resources-for-new-parents/",
+      "publishedAt": "2026-12-04",
+      "topic": "economy",
+      "summary": "More Than $1.3 Million in New Partnerships and City Grants Will Provide Free Newborn Supplies, Strengthen Support for Families, and Expand Midwife-Led Care; Builds on Mayor Lurie’s Strong Starts Initiative, Work Under Family Opportunity Agenda",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie Takes Next Step to Support San Francisco Babies and Families, Expanding Access to Care and Resources for New Parents Office of the Mayor More Than $1.3 Million in New Partnerships and City Grants Will Provide Free Newborn Supplies, Strengthen Support for Families, and Expand Midwife-Led Care; Builds on Mayor Lurie’s Strong Starts Initiative, Work Under Family Opportunity Agenda December 4, 2026 SAN FRANCISCO – Mayor Daniel Lurie today announced more than $1.3 million in new public and private investments to help San Francisco families thrive from pregnancy through a baby’s early years as part of his Strong Starts initiative to improve maternal and infant health outcomes. The investments will provide free newborn supplies to families in need, expand community-based support for families, train more midwives, and grow midwife-led care after birth. Through Strong Starts, Mayor Lurie has brought city departments together to support maternal and infant health in every San Francisco community. The initiative builds on Mayor Lurie’s Family Opportunity Agenda, helping ensure San Francisco families and young people are supported throughout every stage of life. Under that agenda, the mayor has put San Francisco on track to become the first major city in the country where every family with children under five has access to childcare and recently expanded after-school programs . His Family Zoning plan is driving new housing, and Proposition C, which voters passed last month, will more than double the city’s investment in affordable housing . “To make sure San Francisco is a place where families can put down roots and thrive, we are supporting our city’s children and parents at every stage of life,” said Mayor Lurie . “With these new partnerships, we’re ensuring m...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-opens-124-new-affordable-homes-for-veterans-at-1035-van-ness-avenue-",
+      "title": "Mayor Lurie Opens 124 New Affordable Homes for Veterans at 1035 Van Ness Avenue | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-opens-124-new-affordable-homes-for-veterans-at-1035-van-ness-avenue/",
+      "publishedAt": "2026-12-04",
+      "topic": "homelessness",
+      "summary": "New Nancy Pelosi Veterans Community Turns Vacant Building into Permanent Housing and Services for Formerly Homeless Veterans; Builds on Mayor Lurie’s Work to Build Affordable Housing, Support San Francisco’s Veterans",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie Opens 124 New Affordable Homes for Veterans at 1035 Van Ness Avenue Office of the Mayor New Nancy Pelosi Veterans Community Turns Vacant Building into Permanent Housing and Services for Formerly Homeless Veterans; Builds on Mayor Lurie’s Work to Build Affordable Housing, Support San Francisco’s Veterans December 4, 2026 SAN FRANCISCO – Mayor Daniel Lurie today celebrated the grand opening of the Nancy Pelosi Veterans Community at 1035 Van Ness Avenue, a permanent supportive housing development offering 124 permanently affordable studio apartments for formerly homeless and low-income veterans. The project transformed a vacant former assisted living facility into new affordable housing in less than 18 months. This opening builds on Mayor Lurie’s work to expand affordable housing through his Family Opportunity Agenda . His Family Zoning plan is driving new housing creation, while PermitSF is speeding up permitting to get housing built faster and Proposition C, approved by voters in November, will more than double the city&#x27;s investment in affordable housing . In recent months, Mayor Lurie has opened new affordable homes in Bayview-Hunters Point , the Mission , Hayes Valley , and Haight-Ashbury while breaking ground on 100% affordable artist housing on Market Street and 7,200 homes at the former Candlestick Park stadium site. He has also introduced legislation to unlock 2,400 new homes in the Fillmore and recently celebrated new funding that will deliver 60 affordable homes for veterans . “We have a responsibility to make sure those who have served our communities and our country have a safe place to call home. Today, we are taking another step toward ensuring every veteran has the stability and care they deserve,” said Mayor Lurie . “By transforming...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-appoints-rachel-peterson-as-general-manager-of-san-francisco-public-",
+      "title": "Mayor Lurie Appoints Rachel Peterson as General Manager of San Francisco Public Utilities Commission | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-appoints-rachel-peterson-as-general-manager-of-san-francisco-public-utilities-commission",
+      "publishedAt": "2026-12-03",
+      "topic": "economy",
+      "summary": "Peterson Brings Over a Decade of Public Sector Leadership, Commitment to Affordable, Climate-Resilient Utility Services. Builds on Mayor Lurie’s Work to Deliver Reliable City Services, Help Families Navigate Rising Cost of Living.",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie Appoints Rachel Peterson as General Manager of San Francisco Public Utilities Commission Office of the Mayor Peterson Brings Over a Decade of Public Sector Leadership, Commitment to Affordable, Climate-Resilient Utility Services. Builds on Mayor Lurie’s Work to Deliver Reliable City Services, Help Families Navigate Rising Cost of Living. December 3, 2026 SAN FRANCISCO – Mayor Daniel Lurie today appointed Rachel Peterson as general manager of the San Francisco Public Utilities Commission (SFPUC), where she will work to deliver affordable, reliable utility services, climate-resilient infrastructure, and clean water for San Franciscans. Peterson comes to the role with 15 years of experience at the California Public Utilities Commission (CPUC), most recently as executive director, where she oversaw an agency of more than 1,500 staff and served as the lead regulator for privately owned utilities across the state. During her time at the CPUC, she launched a program that helped reduce greenhouse gas emissions by 45% in the state’s electric sector and delivered more than $1 billion in federal and state support for broadband infrastructure, including in San Francisco. Her appointment builds on Mayor Lurie&#x27;s work to deliver reliable city services and help San Francisco families navigate the rising cost of living. Last year, Mayor Lurie cut the ribbon on the Headworks Facility in the Bayview, the first major project in the upgrade of San Francisco&#x27;s oldest wastewater treatment plant, strengthening seismic resilience, improving efficiency, and reducing odors. Earlier this year, the mayor expanded curbside charging so more families can take advantage of electric vehicles and the savings that come with them, and last month he announced Muni service impro...",
+      "scrapeStatus": "scraped"
+    },
+    {
       "id": "lurie-names-new-head-of-public-utilities-commission-as-herrera-retires-2026-12-0",
       "title": "Lurie Names New Head of Public Utilities Commission as Herrera Retires",
       "sourceType": "news",
@@ -254,6 +364,42 @@
       "summary": "Ahead of the planned, end-of-year departure of City Hall veteran Dennis Herrera, Mayor Daniel Lurie has named a new general manager of the SF Public Utilities Commission.",
       "confidence": 0.8,
       "excerpt": "SF Politics Lurie Names New Head of Public Utilities Commission as Herrera Retires By Jay Barmann • December 3, 2026 · 1:27 PM PST • 2 min read Photo via SF Mayor's Office X Facebook Copy link Ahead of the planned, end-of-year departure of City Hall veteran Dennis Herrera, Mayor Daniel Lurie has named a new general manager of the SF Public Utilities Commission. Dennis Herrera, the former City Attorney who became general manager of the SFPUC in the wake of a scandal at City Hall under Mayor London Breed's tenure, announced his retirement from public service back in June. And on Thursday, Mayor Daniel Lurie named his replacement, Rachel Peterson, who has spent 15 years at the California Public Utilities Commission, most recently as its executive director. Peterson said in a statement that she was \"deeply honored\" to be taking the job, and said, \"My vision is to continue operating the SFPUC’s enterprises at this standard of excellence, and at the same time get to work on today’s challenges: affordability and the impacts of climate change.\" Peterson takes the job amidst an El Niño winter season in which SF's stormwater system is already being put to the test — and has arguably already failed — which Mayor Lurie acknowledged in his announcement. \"As rising costs and severe weather put pressure on our residents and infrastructure, Rachel brings experience from years at the CPUC and the commitment as a longtime San Franciscan to deliver for our families and small businesses,” Lurie said. “I am confident she will help us make progress in keeping costs down while strengthening the resilience of the systems San Franciscans depend on.\" Herrera gave a statement on the hiring saying, \"I can think of no one better for the job. Her depth of experience in the California utility sect...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-celebrates-record-breaking-thanksgiving-travel-as-visitors-return-to",
+      "title": "Mayor Lurie Celebrates Record-Breaking Thanksgiving Travel as Visitors Return to San Francisco | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-celebrates-record-breaking-thanksgiving-travel-as-visitors-return-to-san-francisco/",
+      "publishedAt": "2026-11-30",
+      "topic": "economy",
+      "summary": "1.7 Million Travelers Fly Through SFO Over Holiday Period, Exceeding Forecasts and Setting Record for Second Straight Year; Follows Record-Setting Tourism Forecast, Continues Progress to Bring Visitors Back and Accelerate Economic Recovery",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie Celebrates Record-Breaking Thanksgiving Travel as Visitors Return to San Francisco Office of the Mayor 1.7 Million Travelers Fly Through SFO Over Holiday Period, Exceeding Forecasts and Setting Record for Second Straight Year; Follows Record-Setting Tourism Forecast, Continues Progress to Bring Visitors Back and Accelerate Economic Recovery November 30, 2026 SAN FRANCISCO – Mayor Daniel Lurie today celebrated San Francisco International Airport (SFO) setting a new record for Thanksgiving passenger traffic, surpassing forecasts and exceeding the previous record set in 2025. From Thursday, November 19 through Sunday, November 29, SFO served over 1.7 million travelers, eclipsing the previous Thanksgiving record of 1.66 million set the previous year. Earlier this year, the mayor announced that San Francisco is on track to surpass its pre-pandemic record for visitor spending in 2026 and break that record again in 2027, building on SFO&#x27;s record-setting Memorial Day travel in May . Mayor Lurie&#x27;s trip to China and South Korea, which promoted San Francisco&#x27;s sister city relationships with Shanghai and Seoul , has helped drive that progress, as have the major events the city has hosted and will continue to welcome. San Francisco has hosted NBA All-Star Weekend, the Super Bowl, and six FIFA World Cup matches, which together were projected to generate $1.4 billion in regional economic impact , and that momentum continues with Vogue World and the WNBA All-Star Game in 2027, followed by the MLB All-Star Game in 2028. “San Francisco’s rise continues,” said Mayor Lurie . “For the second year in a row, we set the all-time record for Thanksgiving week passenger traffic at SFO. And when people visit San Francisco, our entire city benefits—from our hotels...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-deploys-over-6-million-across-three-programs-to-keep-san-franciscans",
+      "title": "Mayor Lurie Deploys Over $6 Million Across Three Programs to Keep San Franciscans in Their Homes | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-deploys-over-6-million-across-three-programs-to-keep-san-franciscans-in-their-homes/",
+      "publishedAt": "2026-11-30",
+      "topic": "homelessness",
+      "summary": "RFP Launches to Expand Tenant Right to Counsel, Partners Named to Lead Know Your Rights Campaign, and Support Reaches More Than 1,000 Households in Affordable Housing; Follows Package Addressing San Francisco’s Rent Emergency, Builds on Mayor Lurie’s Family Opportunity Agenda",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie Deploys Over $6 Million Across Three Programs to Keep San Franciscans in Their Homes Office of the Mayor RFP Launches to Expand Tenant Right to Counsel, Partners Named to Lead Know Your Rights Campaign, and Support Reaches More Than 1,000 Households in Affordable Housing; Follows Package Addressing San Francisco’s Rent Emergency, Builds on Mayor Lurie’s Family Opportunity Agenda November 30, 2026 SAN FRANCISCO — Mayor Daniel Lurie today announced three programs to help San Franciscans stay in their homes: a request for proposals (RFP) to deploy $3 million in additional Tenant Right to Counsel funding , the partners who will lead a nearly $1 million citywide Know Your Rights campaign, and $2.13 million in onsite resident support for more than 1,000 households in affordable housing communities. The programs follow the legislative package Mayor Lurie announced with the Board of Supervisors in September to protect renters from unwarranted evictions and prevent sudden rent spikes. These protections for renters build on Mayor Lurie’s Family Opportunity Agenda and his administration’s work to help people put down roots in San Francisco. Earlier this month, the mayor signed legislation protecting renters who fall just a bit behind on rent and requiring landlords to disclose the full monthly cost of renting . At the same time, his Family Zoning plan is driving new housing creation so families can afford to raise their kids in the city, and Proposition C, which passed this month, will more than double the city’s investment in affordable housing . Last year, the mayor launched the Family Homelessness Prevention Pilot , and this year’s budget includes $120 million for homelessness prevention and legal services and a $100 million reserve to prepare for potential...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-cuts-red-tape-to-support-downtown-recovery-during-holiday-season-htt",
+      "title": "Mayor Lurie Cuts Red Tape to Support Downtown Recovery During Holiday Season | SF.gov",
+      "sourceType": "official",
+      "url": "https://www.sf.gov/news-mayor-lurie-cuts-red-tape-to-support-downtown-recovery-during-holiday-season/",
+      "publishedAt": "2026-11-30",
+      "topic": "public_safety",
+      "summary": "Makes it Easier to Install Holiday Decor in Union Square, While Easing Decades-Old Construction Moratorium in Lower-Traffic Parts of Downtown; Builds on Mayor Lurie’s Heart of the City Plan, Work Under PermitSF to Speed Up Permitting",
+      "confidence": 0.9,
+      "excerpt": "news Mayor Lurie Cuts Red Tape to Support Downtown Recovery During Holiday Season Office of the Mayor Makes it Easier to Install Holiday Decor in Union Square, While Easing Decades-Old Construction Moratorium in Lower-Traffic Parts of Downtown; Builds on Mayor Lurie’s Heart of the City Plan, Work Under PermitSF to Speed Up Permitting November 30, 2026 SAN FRANCISCO – Mayor Daniel Lurie today announced common-sense permitting reforms that make it easier for Union Square businesses to decorate and spruce up their storefronts for the holidays. Under changes developed in response to business feedback, minor exterior projects like holiday decorations, new signage, and storefront repairs can now move forward without a waiver request during the Holiday Construction Moratorium, which pauses street and sidewalk construction in commercial areas from Thanksgiving through January 1. At the same time, the moratorium is now lifted in parts of downtown that see lower foot traffic during the holidays, including portions of the Financial District and South of Market, so construction there can continue without delay. Since launching PermitSF last year to make permitting fast, predictable, and transparent, the Lurie administration has introduced more than 20 ordinances , including common-sense reforms to make it easier for homeowners to park in their driveways and for businesses to set up cafe tables on the sidewalk and paint their own business name on their storefront . The permitting reforms announced today build on Mayor Lurie&#x27;s Heart of the City plan to accelerate San Francisco&#x27;s economic recovery and revitalize downtown. With crime down 40% last year in Union Square and the Financial District, the broader downtown area has seen retail and hospitality activity rebound, wi...",
       "scrapeStatus": "scraped"
     },
     {
@@ -1465,184 +1611,6 @@
       "confidence": 0.82,
       "excerpt": "This is part of our ongoing coverage of 16th and Mission . Click here for a dashboard of crime statistics updated daily, and read an archive of past coverage here . San Francisco city officials admit there is no quick fix to what has become an intractable problem of illegal drug use and street fencing at the Mission District’s BART plazas. But, they said this week, the city is doubling down on trying to uproot it. Mayor Daniel Lurie in June announced a “90-day strategy” for the the 16th Street and 24th Street BART plazas , and a spokesperson for the Office of Economic and Workforce Development, which is coordinating a multi-agency push on the plazas, confirmed on Thursday that the plan will continue indefinitely. “While the early results of the 90-day strategy are promising, we know our work is far from finished,” read a statement from the Office of Economic and Workforce Development. &#8220;The City is continuing the coordinated work launched as part of the 90-day strategy, and there is no set end date for this next phase at this time.” Coordinated city efforts to crack down on vending and drug use around 16th Street began in March last year with the arrival of a giant San Francisco Police Department “ mobile command unit ” parked on the BART plaza. Since then, the city has deployed police raids , set up “family-friendly” pop-up markets , contracted with private firms to hire street workers to discourage loitering, promised to boost police presence , and held town halls with multiple city departments to address neighbors’ concerns. Mission Local covered the first 100 days of the 2025 crackdown on 16th Street , and continues to report on conditions around the plazas. The latest strategy leans heavily on many of the same approaches that have been tried before, and cit...",
       "scrapeStatus": "scraped"
-    },
-    {
-      "id": "after-500-arrests-and-citations-in-three-months-16th-and-mission-remains-unchang",
-      "title": "After 500 Arrests and Citations In Three Months, 16th and Mission Remains Unchanged",
-      "sourceType": "news",
-      "url": "https://sfist.com/2026/09/04/after-500-arrests-and-citations-in-three-months-16th-and-mission-remains-unchanged/",
-      "discoveryUrl": "https://sfist.com/rss/",
-      "discoverySource": "SFist",
-      "publisher": "SFist",
-      "publishedAt": "2026-09-04",
-      "topic": "homelessness",
-      "summary": "Mayor Daniel Lurie's Whac-a-Mole method of dealing with unsavory street conditions succeeded in shifting a bunch of drug activity to 16th and Mission last year, and now a crackdown there has done little to change things.",
-      "confidence": 0.8,
-      "excerpt": "SF News After 500 Arrests and Citations In Three Months, 16th and Mission Remains Unchanged By Jay Barmann • September 4, 2026 · 1:34 PM PDT • 3 min read Photo A Google Street View image from March 2025 shows the SFPD mobile command truck parked in the 16th and Mission BART Plaza, and little activity around it. X Facebook Copy link Mayor Daniel Lurie's Whac-a-Mole method of dealing with unsavory street conditions succeeded in shifting a bunch of drug activity to 16th and Mission last year, and now a crackdown there has done little to change things. A 90-day \"surge\" effort by the SFPD and other city agencies to address the chaotic conditions in and around the 16th and Mission BART plazas comes to an end today. But how much has it accomplished? As the Chronicle reports , speaking to area residents and business owners, the city's efforts to regularly power-wash the plazas, crack down on illegal vending of mostly stolen goods, and arrest people for drug offenses have only managed to create temporary pauses in the street circus. And the same goes for the 24th Street BART plazas, which have been a magnet for illegal vending dating back years now. As Ryen Motzek, president of the Mission Merchants Association, tells the paper, \"There’s been some changes, and then it goes back to the way it was. It’s not really sustainable.\" There has been ample media coverage of the uptick in drug activity and other crime around Mission Street between 15th and 17th streets, and in the alleys nearby, which coincided with an early 2025 crackdown that took place on Sixth Street, around Civic Center, and in the Tenderloin. That same period saw a brief moment when a surge of drug activity moved into Jefferson Square Park, which led to a February 2025 police raid that yielded 86 arrests — but, as...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "alioto-s-plaza-unveiled-at-fisherman-s-wharf-with-new-seating-beer-concession-20",
-      "title": "Alioto's Plaza Unveiled at Fisherman's Wharf, With New Seating, Beer Concession",
-      "sourceType": "news",
-      "url": "https://sfist.com/2026/09/02/aliotos-plaza-unveiled-at-fishermans-wharf-with-new-seating-beer-concession/",
-      "discoveryUrl": "https://sfist.com/rss/",
-      "discoverySource": "SFist",
-      "publisher": "SFist",
-      "publishedAt": "2026-09-03",
-      "topic": "economy",
-      "summary": "The new waterfront plaza, in the wharf space where Alioto's restaurant once stood, had its ribbon-cutting ceremony on Wednesday, with Mayor Daniel Lurie calling it \"a new reason to return\" to Fisherman's Wharf.",
-      "confidence": 0.8,
-      "excerpt": "SF News Alioto&#x27;s Plaza Unveiled at Fisherman&#x27;s Wharf, With New Seating, Beer Concession By Jay Barmann • September 2, 2026 · 6:12 PM PDT • 3 min read Photo via Port of San Francisco X Facebook Copy link The new waterfront plaza, in the wharf space where Alioto's restaurant once stood, had its ribbon-cutting ceremony on Wednesday, with Mayor Daniel Lurie calling it \"a new reason to return\" to Fisherman's Wharf. Alioto's Plaza, as it is now called, opened to the public on Wednesday, complete with new picnic-table seating, benches facing the Bay, landscaping elements, sculptural seating that looks like ocean waves, and a pop-up space for retail that is currently a temporary home for Woods Beer & Wine Co. — which has plans to open a new taproom nearby in the former Fishermen's Grotto No. 9. We last saw the plans for the plaza, which was built by the Port of San Francisco, almost exactly one year ago , ahead of the demolition of 100-year-old Alioto's in January. The massive, 11,000-square-foot restaurant had sat closed for several years, and neither the Port nor the city could find any takers for it. A decision was subsequently made to turn the space, which sits between two other buildings facing the harbor, into a public plaza. Photo via Port of SF Alioto's, which began life as a fish stand in Stall #8 at the wharf in 1925, later becoming Alioto's No. 8 restaurant, was a fixture at Fisherman's Wharf and touchstone for many local families. Its original proprietor, Nunzio Alioto Sr., died in 1933, and the restaurant was then operated by his children and grandchildren. The restaurant, like others at Fisherman's Wharf, closed when the pandemic hit and the family closed it for good in 2022 after being let out of their lease. \"For generations, San Franciscans and vis...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "san-francisco-mayor-says-city-will-redo-all-homelessness-services-contracts-2026",
-      "title": "San Francisco mayor says city will redo all homelessness services contracts",
-      "sourceType": "news",
-      "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-mayor-says-city-will-redo-all-homelessness-services-contracts/",
-      "discoveryUrl": "https://www.cbsnews.com/sanfrancisco/latest/rss/main",
-      "discoverySource": "CBS San Francisco",
-      "publisher": "CBS San Francisco",
-      "publishedAt": "2026-09-01",
-      "topic": "homelessness",
-      "summary": "The mayor's office said the City plans to redo all contracts involving homeless services to focus on better \"outcomes and accountability for results.\"",
-      "confidence": 0.8,
-      "excerpt": "Politics San Francisco mayor says city will redo all homelessness services contracts By John Ramos John Ramos John Ramos John Ramos accidentally launched a lifelong career in journalism when he began drawing editorial cartoons and writing smart-alecky satire pieces for the Bakersfield High School newspaper. Read Full Bio John Ramos August 31, 2026 / 8:33 PM PDT / CBS San Francisco Add CBS News on Google Mayor Daniel Lurie says despite all the money San Francisco has spent on homelessness, the system is still a failure. On Monday, he announced a multi-year effort to find real solutions and said he is holding the organizations that currently provide services responsible for the mess. Much of the work of dealing with the homeless is handled by nonprofit organizations that the City contracts with. The mayor's office said the City plans to redo all contracts involving homeless services to focus on better \"outcomes and accountability for results.\" In a statement, Lurie said, \"We are not going to continue spending $1&#8239;billion&#8239;of taxpayer money on a failing system &mdash; We're&#8239;fixing the system so we can deliver the safe and clean streets every San Franciscan deserves.\" Mike Levine, director of San Francisco's Department of Homelessness and Supportive Housing, or HSH, explained the plan. \"So, we have an opportunity for everything that we do,\" he said. \"To restructure. redesign, how we purchase those services, what outcomes we're trying to accomplish, and who's going to be providing those services. Because we're going to have a competitive procurement, where organizations are going to have to raise their hand and apply to continue serving San Franciscans.\" Those services include everything from addiction treatment, to food and medical help, to providing perm...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-daniel-lurie-says-san-francisco-will-review-all-homelessness-service-contr",
-      "title": "Mayor Daniel Lurie says San Francisco will review all homelessness service contracts",
-      "sourceType": "news",
-      "url": "https://www.cbsnews.com/sanfrancisco/video/mayor-daniel-lurie-says-san-francisco-will-review-all-homelessness-service-contracts/",
-      "discoveryUrl": "https://www.cbsnews.com/sanfrancisco/latest/rss/main",
-      "discoverySource": "CBS San Francisco",
-      "publisher": "CBS San Francisco",
-      "publishedAt": "2026-09-01",
-      "topic": "homelessness",
-      "summary": "John Ramos reports.",
-      "confidence": 0.8,
-      "excerpt": "Mayor Daniel Lurie says San Francisco will review all homelessness service contracts - CBS San Francisco Bay Area Top News SF/Peninsula News East Bay News South Bay News North Bay News Bay Area Crime Tech Health Politics LGBTQ Entertainment KPIX Special Reports First Alert Weather Radars & Maps All Sports CBS Sports HQ San Francisco 49ers San Francisco Giants Golden State Warriors Golden State Valkyries San Jose Sharks Cal Stanford College Sports Station Info KPIX What's On KPIX Contests & Promotions Advertise With Us Contact Us Download the App Galleries Memorials Watch CBS News Mayor Daniel Lurie says San Francisco will review all homelessness service contracts John Ramos reports. View CBS News In CBS News App Open Chrome Safari Continue",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-moves-to-overhaul-500m-in-homelessness-contracts-2026-08-31",
-      "title": "Mayor moves to overhaul $500M in homelessness contracts",
-      "sourceType": "news",
-      "url": "https://sfstandard.com/2026/08/31/lurie-moves-overhaul-500m-homelessness-contracts/",
-      "discoveryUrl": "https://sfstandard.com/2026/08/31/lurie-moves-overhaul-500m-homelessness-contracts/",
-      "discoverySource": "Anthropic web search",
-      "publisher": "SF Standard",
-      "publishedAt": "2026-08-31",
-      "topic": "homelessness",
-      "summary": "One of the Lurie administration’s goals was to begin the overhaul in September 2025.",
-      "confidence": 0.9,
-      "excerpt": "Eighteen months after putting service providers for San Francisco’s homeless population on notice, Mayor Daniel Lurie took a long-awaited step toward overhauling how the city awards at least half a billion dollars in contracts annually. On Monday, the Lurie administration launched a multi-year effort to re-award its full portfolio of homelessness services and housing contracts through a competitive process and to reorient contracts around performance measures and outcomes. How much the system will change and what standards providers will be judged on remain unclear. But city officials said the restructuring could lead to fewer contracts, consolidating programs that offer overlapping services, and shifting more funding to high-performing providers. “We are not going to continue spending $1 billion of taxpayer money on a failing system — we’re fixing the system so we can deliver the safe and clean streets every San Franciscan deserves,” Lurie said Monday. The announcement comes after years of public scrutiny over the city’s massive spending to address the homelessness and addiction crises. It follows recent backlash over the city’s oversight of homelessness contracts and comes about two months after a new executive director took over the Department of Homelessness and Supportive Housing. The initiative is one of several reforms Lurie vowed shortly after taking office to address the fragmented homelessness and behavioral health systems. In a March 2025 executive directive , he said the city’s approach had “not been working” and laid out a series of changes to “better help our most vulnerable residents while ensuring that public spaces remain safe and clean, and taxpayer resources are responsibly managed.” Among them was a goal to “begin the re-procurement of health and...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-launches-sweeping-effort-to-redo-all-city-homelessness-contracts-wit",
-      "title": "Mayor Lurie Launches Sweeping Effort to Redo All City Homelessness Contracts With Focus on Outcomes, Accountability for Results",
-      "sourceType": "official",
-      "url": "https://www.sf.gov/news-mayor-lurie-launches-sweeping-effort-to-redo-all-city-homelessness-contracts-with-focus-on-outcomes-accountability-for-results",
-      "discoveryUrl": "https://www.sf.gov/news-mayor-lurie-launches-sweeping-effort-to-redo-all-city-homelessness-contracts-with-focus-on-outcomes-accountability-for-results",
-      "discoverySource": "Anthropic web search",
-      "publisher": "SF.gov",
-      "publishedAt": "2026-08-30",
-      "topic": "homelessness",
-      "summary": "Mayor announced major multi-year effort to redo all city homelessness services contracts with focus on outcomes-based contracting. Unsheltered homelessness fell 22% to 15-year low. City consolidated street outreach, increased shelter placements by 40%, opened crisis stabilization center, and stood up 600+ new treatment-focused beds.",
-      "confidence": 0.9
-    },
-    {
-      "id": "new-plan-emerges-to-rename-embarcadero-plaza-after-former-sf-mayor-art-agnos-202",
-      "title": "New Plan Emerges to Rename Embarcadero Plaza After Former SF Mayor Art Agnos",
-      "sourceType": "news",
-      "url": "https://sfist.com/2026/08/29/new-plan-emerges-to-rename-embarcadero-plaza-after-former-sf-mayor-art-agnos/",
-      "discoveryUrl": "https://sfist.com/rss/",
-      "discoverySource": "SFist",
-      "publisher": "SFist",
-      "publishedAt": "2026-08-29",
-      "topic": "economy",
-      "summary": "A new plan officially introduced on Friday calls for San Francisco's Embarcadero Plaza to be renamed Art Agnos Plaza in honor of the former mayor who championed the removal of the Embarcadero Freeway following the damage it sustained in the 1989 Loma Prieta earthquake.",
-      "confidence": 0.8,
-      "excerpt": "SF News / Zack Ruskin New Plan Emerges to Rename Embarcadero Plaza After Former SF Mayor Art Agnos Published Aug 29, 2026 · 1:34 PM PDT Credit: Tony Avelar/San Francisco Giants/Getty Images --> A new plan officially introduced on Friday calls for San Francisco's Embarcadero Plaza to be renamed Art Agnos Plaza in honor of the former mayor who championed the removal of the Embarcadero Freeway following the damage it sustained in the 1989 Loma Prieta earthquake. As the Chronicle reports , should the resolution pass the San Francisco Recreation and Park Commission's Capital Committee this upcoming Wednesday, it will then be subject to a full commission vote in the next month. If successful, the red-brick area of Embarcadero Plaza first known as Justin Herman Plaza would subsequently become Art Agnos Plaza. In a statement shared with the Chronicle, current San Francisco mayor Daniel Lurie highlighted what his predecessor was able to achieve during his time in office. \"When the Loma Prieta earthquake struck San Francisco, it was Art Agnos who helped guide our city through one of the most challenging moments in its history — and who seized that moment to transform our iconic waterfront for generations to come,” Lurie said. “As we once again reimagine a vital part of our waterfront, it is only fitting that we honor former Mayor Agnos’s legacy.” The new plans would also rename an adjacent green space in Sue Bierman Park as Sue Bierman Commons. Bierman, who died in 2006, was an activist and former Board of Supervisors member who played a major role in preventing the construction of a proposed freeway artery through Golden Gate Park. Along with Art Agnos Plaza, the two parcels would subsequently be known as Embarcadero Park and cover a span of five acres. The redesign will repo...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "lurie-rejects-core-reforms-of-homelessness-oversight-audit-2026-08-24",
-      "title": "Lurie rejects core reforms of homelessness oversight audit",
-      "sourceType": "news",
-      "url": "https://sfstandard.com/2026/08/24/lurie-homelessness-oversight/",
-      "discoveryUrl": "https://sfstandard.com/2026/08/24/lurie-homelessness-oversight/",
-      "discoverySource": "Anthropic web search",
-      "publisher": "San Francisco Standard",
-      "publishedAt": "2026-08-24",
-      "topic": "homelessness",
-      "summary": "The civil grand jury’s key recommendations aimed to increase oversight of funding and sites where unhoused people overdose.",
-      "confidence": 0.9,
-      "excerpt": "Mayor Daniel Lurie rejected several key recommendations from a highly critical San Francisco civil grand jury report on the city’s oversight of homelessness services, including proposals to publicly track deaths and overdoses by individual housing sites and subject nonprofit contracts to greater scrutiny. The June report found serious gaps in how the city oversees the nearly $500 million it spends annually on nonprofit homelessness contracts. The grand jury found that, despite collecting reports on hundreds of deaths, overdoses, and other serious incidents, city leaders have failed to systematically analyze related internal data to identify troubled housing sites or service providers. The investigation also questioned whether the 3-year-old Homelessness Oversight Commission is doing right by its name, finding that it had largely stopped reviewing contract renewals and extensions and had not fully used its authority to hold the Homelessness and Supportive Housing Department and its outside contractors accountable. The grand jury recommended that the oversight commission request audits of permanent supportive housing sites following spikes in overdoses and deaths at the facilities. Lurie wasn’t on board with that. In a detailed response to the grand jury released Monday, the mayor’s office acknowledged that the oversight commission has the authority to conduct performance audits of the city’s homelessness department, as well as systemic factors behind overdoses and deaths. However, the mayor’s office said the commission has limited analytical capacity and staffing. And Lurie hasn’t indicated a desire to change that. His office added that the homelessness department “is already partnering with departments to strategically address issues of overdoses in [permanent suppor...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "meet-the-district-10-candidates-how-would-you-vote-on-the-rv-ban-2026-08-20",
-      "title": "Meet the District 10 candidates: How would you vote on the RV ban?",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/08/meet-the-district-10-candidates-rv-ban/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-08-20",
-      "topic": "homelessness",
-      "summary": "It's been over one year since Mayor Daniel Lurie restricted parking for RVs to two hours. How would the District 10 candidates have voted?",
-      "confidence": 0.82,
-      "excerpt": "Welcome back to our “Meet the Candidates” series, where District 10 supervisor candidates respond to questions each week in 100 words or fewer. Answers will be published every Thursday. District 10 includes neighborhoods in the city’s largest southeast sector, including Bayview-Hunters Point, Potrero Hill, Visitacion Valley, Dogpatch, Sunnydale, Portola, and others. Each candidate is first ordered alphabetically, then rotated each week. It’s been over a year since San Francisco began cracking down on RVs parked on public streets. The enforcement followed new legislation that limited parking for large vehicles to two hours across the city. At the same time, city officials vowed to match the hundreds of people currently living in RVs with housing — as long as they could prove they had been parked in San Francisco since May 2025. The program has so far matched more than 200 households to housing, according to the mayor’s office, but Mission Local found that dozens of RV dwellers were unable to secure a permit, which would temporarily protect their vehicle from being towed while they work with the city to find housing. Others, Mission Local found, are now living in a small car or a tent. The majority of these vehicles are parked in Bayview-Hunters Point, where parking enforcement is more limited. Before the RV crackdown began, San Francisco’s Department of Homelessness and Supportive Housing had already closed its last “safe parking” site, the Bayview Vehicle Triage Center, which allowed for RVs to park for free, and connected them with social services . Supervisor Shamann Walton, who represents District 10, was one of the few supervisors who voted against the new RV parking rules. “They don’t have anywhere to put anybody,” Walton said at the time. Mission Local asked ea...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-blasts-prop-i-as-a-8216-slush-fund-his-office-would-control-the-mone",
-      "title": "Mayor Lurie blasts Prop. I as a &#8216;slush fund.’ His office would control the money.",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/08/mayor-daniel-lurie-slush-fund-proposition-i-affordable-housing-social-housing-democratic-socialists-of-america-dsa/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-08-17",
-      "topic": "public_safety",
-      "summary": "It's deeply unfortunate that San Francisco's mayor is credibly telling voters there’s a slush fund being run out of his office",
-      "confidence": 0.82,
-      "excerpt": "A long time ago, in a school not so far, far away, your humble narrator had a job feeding Scantron multiple-choice tests through the grading machine. The device emitted a telltale click every time it marked a wrong answer. When you ran an ace student’s test through the machine, it would make a pop or two. But, for a particular class clown, God help me, that machine sounded like being strafed by an AK-47 — the audible signifier of a barrage of uninterrupted nonsense. Sometimes, all these years later, I still hear that staccato burst in my head, unbidden, when reading or hearing the words of certain politicians. It is surprising — and disappointing — that the most recent politician to induce this unwelcome nostalgia is Mayor Daniel Lurie. In a joint press release with the police and firefighter unions issued last week, Lurie took aim at Proposition I, an affordable-housing measure . Fair enough: There’s nothing wrong with the mayor opposing this measure, which was signature-gathered onto the ballot largely by the Democratic Socialists of America. That’s especially the case when his office, labor, the Board of Supervisors, affordable housing developers and others have already created Prop. C, their own deeply negotiated, consensus affordable-housing measure , to bolster the Housing Trust Fund. Affordable-housing groups wrote the future Prop. I, but dropped it as part of the grand bargain that led to Prop. C. But that deal evidently didn't apply to every last vestige of the city's left: Those meddling kids at the DSA picked it up and signature-gathered it onto the ballot, so here we are. Some degree of irritation is understandable. The issue, however, isn’t with the mayor’s sentiment but his salesmanship. To wit: Lurie described Prop. I as an “unaccountable slush fund.”...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "yimby-leaders-give-mayor-lurie-a-b-on-housing-mayor-mamdani-he-gets-an-a-2026-08",
-      "title": "YIMBY leaders give Mayor Lurie a B- on housing. Mayor Mamdani? He gets an A-.",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/08/san-francisco-new-york-lurie-mamdani-housing-yimby/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-08-14",
-      "topic": "economy",
-      "summary": "San Francisco YIMBY leader describes ‘slowly festering irritation’ with Mayor Daniel Lurie.",
-      "confidence": 0.82,
-      "excerpt": "Who’s better on housing, San Francisco Mayor Daniel Lurie or (socialist) New York Mayor Zohran Mamdani? That’s the question that Laura Foote, executive director of YIMBY Action, and Ryder Kessler, co-founder of Abundance New York, set out to answer in an hour-long discussion on Substack Live this morning moderated by writer Scott Alan Lucas. There was a clear answer: Kessler in New York gave his mayor an A-, and Foote in San Francisco said hers was only deserving of a B-, or maybe even a C+. “He's holding back,” Foote said. To be fair, she said, the city has made some good pro-housing moves under Lurie: He helped pass San Francisco’s first major upzoning in the city’s west and north in decades, and also recently helped lower the rate of affordable units required in new housing projects from 15 percent to 5 percent. But, she said, the city is still fighting the YIMBYs. “I'm now on my second lawsuit against the city of San Francisco,” Foote said. One of those lawsuits was against last year’s upzoning plan to allow taller buildings , which YIMBY Action felt did not go far enough — the organization accused San Francisco of violating the state law that had required it to upzone in the first place by not increasing heights as much as it should have. The second lawsuit, filed this month, was similar: It alleged the city was not in compliance with SB 79, a state law requiring that apartment buildings be allowed near public transit. On top of that, Lurie has also opposed the Marina Safeway project, a proposed 22-story development on the waterfront in a wealthy neighborhood. “I think that we have a catastrophe on our hands and need to have solutions at scale with that,” Foote said, adding that she would prefer a maximalist approach. “I wanted him to be the YIMBY hero,” she sai...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "affordable-housing-measure-would-deprive-cops-of-funding-lurie-says-2026-08-13",
-      "title": "Affordable housing measure would deprive cops of funding, Lurie says",
-      "sourceType": "news",
-      "url": "https://sfstandard.com/2026/08/13/sf-prop-i-affordable-housing-police-fire-unions-oppose/",
-      "discoveryUrl": "https://sfstandard.com/2026/08/13/sf-prop-i-affordable-housing-police-fire-unions-oppose/",
-      "discoverySource": "Anthropic web search",
-      "publisher": "San Francisco Standard",
-      "publishedAt": "2026-08-13",
-      "topic": "public_safety",
-      "summary": "The mayor and police and fire unions came out against the Affordable Housing Guarantee Act.",
-      "confidence": 0.9,
-      "excerpt": "To meet a state mandate, San Francisco needs to plan for 46,000 additional units of affordable housing by 2031. Every single one of those units is going to cost money. And where that money will come from is the subject of endless debate. Recent discussion has focused on transfer taxes , which property owners pay when they sell or transfer ownership. In 2020, voters passed a measure to double transfer taxes on sales greater than $10 million, with the extra revenue to be directed toward affordable housing. But that intention wasn’t legally binding, and the revenue went into the general fund, meaning it goes toward a range of city services. Now, a coalition of advocates has put Proposition I on the November ballot to formally dedicate revenue from transfer taxes — about $120 million each year — to affordable housing. City departments currently enjoying funding from transfer tax revenue are, no surprise, not enthused. Police and firefighter unions and Mayor Daniel Lurie have come out against Prop. I , arguing that it takes money away from public safety. “The measure is unlikely to lead to new affordable housing and would carve a massive, permanent hole in the city’s general fund — the same fund that pays the firefighters, paramedics, and police officers who respond when San Franciscans call 911,” the unions said. They encourage voters to vote no on I and yes on Proposition C, Supervisor Myrna Melgar’s Housing Trust Fund Expansion Act, which would be funded by property taxes. The release characterized the measure as writing a “blank check to nonprofits” and argued that the city needs money to recruit first responders. “Every dollar this measure takes away is a dollar that can’t staff a firehouse, run an ambulance, or answer a 911 call,” said Sam Gebler, president of San F...",
-      "scrapeStatus": "scraped"
     }
   ],
   "promises": [
@@ -1989,7 +1957,7 @@
         "san-francisco-doubles-affordable-housing-fund-to-125m-annually-2026-05-19"
       ],
       "aiConfidence": 0.88,
-      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 188 versus baseline 696.",
+      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 197 versus baseline 696.",
       "reviewStatus": "approved",
       "linkedMetricIds": [
         "housing-units-proposed-in-issued-permits"
@@ -2121,7 +2089,7 @@
       "observations": [],
       "datasetId": "vw6y-z8j6",
       "methodology": "DataSF 311 Cases filtered to service_name = Encampments",
-      "lastRefreshed": "2026-12-07T08:29:09.250Z"
+      "lastRefreshed": "2026-12-10T14:34:09.667Z"
     },
     {
       "id": "homeless-shelter-waitlist",
@@ -2140,7 +2108,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "Needs a verified recurring public HSH shelter/waitlist dataset with stable API fields",
-      "lastRefreshed": "2026-12-07T08:29:09.250Z"
+      "lastRefreshed": "2026-12-10T14:34:09.667Z"
     },
     {
       "id": "overdose-related-911-responses",
@@ -2217,7 +2185,7 @@
       ],
       "status": "active",
       "methodology": "DataSF Overdose-Related 911 Responses by Emergency Medical Services",
-      "lastRefreshed": "2026-12-07T08:29:09.250Z",
+      "lastRefreshed": "2026-12-10T14:34:09.667Z",
       "evidenceSourceIds": [
         "datasf-overdose-related-911-responses"
       ]
@@ -2233,13 +2201,42 @@
       "evidenceSourceIds": [
         "datasf-substance-use-services"
       ],
-      "status": "needs_verified_source",
-      "baseline": null,
-      "latest": null,
-      "observations": [],
+      "status": "active",
+      "baseline": 55904,
+      "latest": 47660,
+      "observations": [
+        {
+          "date": "2025-01-01",
+          "value": 55904
+        },
+        {
+          "date": "2025-04-01",
+          "value": 46460
+        },
+        {
+          "date": "2025-07-01",
+          "value": 51108
+        },
+        {
+          "date": "2025-10-01",
+          "value": 41664
+        },
+        {
+          "date": "2026-01-01",
+          "value": 56619
+        },
+        {
+          "date": "2026-04-01",
+          "value": 39624
+        },
+        {
+          "date": "2026-07-01",
+          "value": 47660
+        }
+      ],
       "datasetId": "ubf6-e57x",
       "methodology": "DataSF San Francisco Department of Public Health Substance Use Services",
-      "lastRefreshed": "2026-12-07T08:29:09.250Z"
+      "lastRefreshed": "2026-12-10T14:34:09.667Z"
     },
     {
       "id": "housing-permits-issued",
@@ -2254,7 +2251,7 @@
       ],
       "status": "active",
       "baseline": 1422,
-      "latest": 152,
+      "latest": 258,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2350,12 +2347,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 152
+          "value": 258
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits, deduplicated by permit_number for issued residential proposed_use records",
-      "lastRefreshed": "2026-12-07T08:29:09.250Z"
+      "lastRefreshed": "2026-12-10T14:34:09.667Z"
     },
     {
       "id": "housing-units-proposed-in-issued-permits",
@@ -2370,7 +2367,7 @@
       ],
       "status": "active",
       "baseline": 696,
-      "latest": 188,
+      "latest": 197,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2466,12 +2463,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 188
+          "value": 197
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits proposed_units minus existing_units for issued residential permits, deduplicated by permit_number",
-      "lastRefreshed": "2026-12-07T08:29:09.250Z"
+      "lastRefreshed": "2026-12-10T14:34:09.667Z"
     },
     {
       "id": "downtown-office-vacancy-rate",
@@ -2490,7 +2487,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "SF.gov Office Vacancy Rate identifies a public downtown recovery indicator, but its stable DataSF API endpoint still needs schema verification",
-      "lastRefreshed": "2026-12-07T08:29:09.250Z"
+      "lastRefreshed": "2026-12-10T14:34:09.667Z"
     }
   ],
   "topics": [
@@ -2540,7 +2537,7 @@
       "promiseCount": 5,
       "averageProgress": null,
       "risk": "medium",
-      "insight": "1 Public SF metric connected; status still requires human review before causal claims."
+      "insight": "2 Public SF metrics connected; status still requires human review before causal claims."
     }
   ],
   "connectors": [
@@ -2595,6 +2592,28 @@
   ],
   "majorNews": [
     {
+      "id": "mayor-lurie-opens-124-new-affordable-homes-for-veterans-at-1035-van-ness-avenue",
+      "headline": "Mayor Lurie Opens 124 New Affordable Homes for Veterans at 1035 Van Ness Avenue | SF.gov",
+      "url": "https://www.sf.gov/news-mayor-lurie-opens-124-new-affordable-homes-for-veterans-at-1035-van-ness-avenue/",
+      "publishedAt": "2026-12-04",
+      "publisher": "SF.gov",
+      "topic": "homelessness",
+      "whyItMatters": "New Nancy Pelosi Veterans Community Turns Vacant Building into Permanent Housing and Services for Formerly Homeless Veterans; Builds on Mayor Lurie’s Work to Build Affordable Housing, Support San Francisco’s Veterans",
+      "sourceId": "mayor-lurie-opens-124-new-affordable-homes-for-veterans-at-1035-van-ness-avenue-",
+      "selectionMethod": "fallback"
+    },
+    {
+      "id": "sf-seeks-300-million-in-budget-cuts-as-mayor-pushes-tax-breaks-for-multimillion",
+      "headline": "SF Seeks $300 Million In Budget Cuts as Mayor Pushes Tax Breaks for Multimillion-Dollar Property Deals",
+      "url": "https://sfist.com/2026/12/09/sf-seeks-300-million-in-budget-cuts-as-mayor-pushes-tax-breaks-for-million-dollar-property-deals/",
+      "publishedAt": "2026-12-09",
+      "publisher": "SFist",
+      "topic": "city_government",
+      "whyItMatters": "A software outage delayed a vote on SFs controversial BUILD Act, which would cut taxes on property sales over $10 million, as Mayor Lurie simultaneously asks city departments to cut $300 million in spending over the next two years.",
+      "sourceId": "sf-seeks-300-million-in-budget-cuts-as-mayor-pushes-tax-breaks-for-multimillion-",
+      "selectionMethod": "fallback"
+    },
+    {
       "id": "mayor-lurie-expands-city-x27-s-shelter-capacity-to-ensure-san-franciscans-can-sl",
       "headline": "Mayor Lurie Expands City&#x27;s Shelter Capacity to Ensure San Franciscans Can Sleep Inside During El Nino Storm Season | SF.gov",
       "url": "https://www.sf.gov/news-mayor-lurie-expands-citys-shelter-capacity-to-ensure-san-franciscans-can-sleep-inside-during-el-nino-storm-season/",
@@ -2603,28 +2622,6 @@
       "topic": "homelessness",
       "whyItMatters": "Interfaith Winter Shelter Program Creates Space for up to 80 People Every Night; Continues Mayor Lurie’s Work to Address Homelessness and Behavioral Health, Prepare San Francisco for El Niño",
       "sourceId": "mayor-lurie-expands-city-x27-s-shelter-capacity-to-ensure-san-franciscans-can-sl",
-      "selectionMethod": "fallback"
-    },
-    {
-      "id": "sf-mayor-daniel-lurie-resurrects-plan-to-cut-taxes-on-big-real-estate-sales-2026",
-      "headline": "SF Mayor Daniel Lurie Resurrects Plan to Cut Taxes on Big Real Estate Sales",
-      "url": "https://sfist.com/2026/11/20/sf-mayor-daniel-lurie-resurrects-plan-to-cut-taxes-on-big-real-estate-sales/",
-      "publishedAt": "2026-11-20",
-      "publisher": "SFist",
-      "topic": "city_government",
-      "whyItMatters": "After putting the proposal on hold amid concerns about the city's budget, Mayor Daniel Lurie and Supervisor Bilal Mahmood are reviving a plan to cut real estate transfer taxes on property sales of $10 million or more.",
-      "sourceId": "sf-mayor-daniel-lurie-resurrects-plan-to-cut-taxes-on-big-real-estate-sales-2026",
-      "selectionMethod": "fallback"
-    },
-    {
-      "id": "mayor-lurie-unveils-department-of-planning-and-building-to-build-housing-issue-p",
-      "headline": "Mayor Lurie Unveils Department of Planning and Building to Build Housing, Issue Permits Faster | SF.gov",
-      "url": "https://www.sf.gov/news-mayor-lurie-unveils-department-of-planning-and-building-to-build-housing-issue-permits-faster/",
-      "publishedAt": "2026-11-18",
-      "publisher": "SF.gov",
-      "topic": "economy",
-      "whyItMatters": "Sarah Dennis Phillips to Lead Department With Focus on Getting Housing Built and Small Businesses Open; Action Made Possible by Expected Authority Under Prop. F, With New Structure Providing Clear Lines of Authority and Strengthening Accountability; Builds on Mayor Lurie’s Work Under PermitSF to Speed Up Permitting for New Homes and Small Businesses",
-      "sourceId": "mayor-lurie-unveils-department-of-planning-and-building-to-build-housing-issue-p",
       "selectionMethod": "fallback"
     }
   ],
