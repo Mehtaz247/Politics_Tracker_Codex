@@ -4,7 +4,7 @@
     "role": "Mayor of San Francisco",
     "jurisdiction": "San Francisco, California",
     "trackingSince": "2025-01-08",
-    "lastUpdated": "2026-12-10T14:34:09.823Z",
+    "lastUpdated": "2026-12-13T13:34:24.958Z",
     "trackingMode": "balanced",
     "dataPolicy": "Uses balanced source collection plus public San Francisco datasets only. No approval ratings and no fabricated metric, status, or progress values."
   },
@@ -255,6 +255,21 @@
       "confidence": 0.78
     },
     {
+      "id": "mayor-lurie-extends-el-ni-o-emergency-opens-500k-fund-for-flood-damage-2026-12-0",
+      "title": "Mayor Lurie extends El Niño emergency, opens $500K fund for flood damage",
+      "sourceType": "news",
+      "url": "https://missionlocal.org/2026/12/el-nino-2026-emergency-extension/",
+      "discoveryUrl": "https://missionlocal.org/feed/",
+      "discoverySource": "Mission Local",
+      "publisher": "Mission Local",
+      "publishedAt": "2026-12-08",
+      "topic": "homelessness",
+      "summary": "City announces grant funding, loosened restrictions to help San Franciscans hit by expected rainstorms",
+      "confidence": 0.82,
+      "excerpt": "San Francisco Mayor Daniel Lurie announced on Tuesday an extension to the city’s El Niño emergency declaration in advance of more damaging rainstorms expected this month. The city’s existing emergency was declared on Oct. 23 and called for city agencies to deliver a speedier, coordinated response. That declaration will now be extended for 60 days until Feb. 21, 2027, according to a statement from the mayor’s office. Separately, the city will establish a $500,000 relief fund to help businesses damaged by flooding. Eligible businesses can receive up to $10,000 each from the Office of Economic and Workforce Development. We're more than halfway to our goal! Donate today — keep us free A fierce Nov. 18 storm dropped 2.64 inches of rain on downtown San Francisco, breaking a 108-year-old record of 2.24 inches that was first set in 1918 for the same date.The rains filled San Francisco’s 22 miles of underground stormwater storage, and the city's 311 system logged almost 1,000 reports of flooding and sewer problems. El Niño is expected to cause more intense storms this month, along with high tides that swamp roads and shorelines. Officials are urging people to make preparations in case heavy rains and water once again overwhelm San Francisco’s drainage systems. Grants of up to $10,000 are available on a first-come, first-served basis to repair damaged property, replace lost inventory or equipment, or pay for flood-mitigation projects. The largest grants are reserved for businesses in the city's most dire flood zones, including parts of the Mission . The money will come from existing funds for small businesses at the Office of Economic and Workforce Development, said a mayoral spokesperson. The maximum grant amount is double what the city offered businesses after the 2022-23 wi...",
+      "scrapeStatus": "scraped"
+    },
+    {
       "id": "mayor-lurie-delivers-recovery-funding-for-small-businesses-after-november-floodi",
       "title": "Mayor Lurie Delivers Recovery Funding for Small Businesses After November Flooding, Extends El Nino Emergency Declaration to Help San Franciscans Stay Prepared and Recover | SF.gov",
       "sourceType": "official",
@@ -289,19 +304,6 @@
       "confidence": 0.9,
       "excerpt": "news Mayor Lurie, President Mandelman Advance Permanent Home for San Francisco&#x27;s LGBTQ+ History Museum Office of the Mayor City Reaches Lease Agreement with GLBT Historical Society for Castro Museum, Supported by Local and State Investments; Builds on Mayor Lurie’s Work to Support and Celebrate San Francisco’s LGBTQ+ Community December 8, 2026 SAN FRANCISCO – Mayor Daniel Lurie and Board of Supervisors President Rafael Mandelman today announced an agreement with the GLBT Historical Society to establish a permanent home for the society’s LGBTQ+ history museum at 2282 Market Street in the Castro. The lease and operating agreement, which will be submitted to the Board of Supervisors for approval, provides for an initial seven-year term, with two five-year extension options, for a total of up to 17 years. If the society meets the performance benchmarks outlined in the agreement, it will have the option to purchase the property for $1. The agreement secures a long-term home for the museum on the building’s second floor, providing dedicated space to preserve and share the stories, struggles, triumphs, and contributions of LGBTQ+ communities to the neighborhood that has played a defining role in LGBTQ+ history and culture. The museum’s permanent home advances Mayor Lurie’s work to support and celebrate San Francisco’s LGBTQ+ community. Earlier this year, the mayor signed legislation expanding the landmark designation for the site of the Compton’s Cafeteria Riot, fortifying the city’s recognition of a defining moment in the fight for transgender rights. In this year’s budget, Mayor Lurie maintained funding for LGBTQ+ community-based organizations and services for San Franciscans living with HIV and AIDS , while closing a $642 million deficit driven by hundreds of millio...",
       "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-extends-el-ni-o-emergency-opens-500k-fund-for-flood-damage-2026-12-0",
-      "title": "Mayor Lurie extends El Niño emergency, opens $500K fund for flood damage",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/12/el-nino-2026-emergency-extension/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-12-08",
-      "topic": "city_government",
-      "summary": "City announces grant funding, loosened restrictions to help San Franciscans hit by expected rainstorms Mayor Lurie extends El Niño emergency, opens $500K fund for flood damage",
-      "confidence": 0.82
     },
     {
       "id": "mayor-lurie-assemblymember-haney-da-jenkins-announce-bill-to-crack-down-on-misus",
@@ -1726,7 +1728,7 @@
         "mayor-lurie-launches-breaking-the-cycle-fund-to-deliver-transformation-of-city-s"
       ],
       "aiConfidence": 0.88,
-      "statusNote": "Latest overdose-related EMS responses were 216, down from the 2025 peak but still not evidence that open-air drug markets have been ended citywide.",
+      "statusNote": "Latest overdose-related EMS responses were 102, down from the 2025 peak but still not evidence that open-air drug markets have been ended citywide.",
       "reviewStatus": "approved",
       "linkedMetricIds": [
         "overdose-related-911-responses"
@@ -1957,7 +1959,7 @@
         "san-francisco-doubles-affordable-housing-fund-to-125m-annually-2026-05-19"
       ],
       "aiConfidence": 0.88,
-      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 197 versus baseline 696.",
+      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 201 versus baseline 696.",
       "reviewStatus": "approved",
       "linkedMetricIds": [
         "housing-units-proposed-in-issued-permits"
@@ -2089,7 +2091,7 @@
       "observations": [],
       "datasetId": "vw6y-z8j6",
       "methodology": "DataSF 311 Cases filtered to service_name = Encampments",
-      "lastRefreshed": "2026-12-10T14:34:09.667Z"
+      "lastRefreshed": "2026-12-13T13:34:24.832Z"
     },
     {
       "id": "homeless-shelter-waitlist",
@@ -2108,7 +2110,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "Needs a verified recurring public HSH shelter/waitlist dataset with stable API fields",
-      "lastRefreshed": "2026-12-10T14:34:09.667Z"
+      "lastRefreshed": "2026-12-13T13:34:24.832Z"
     },
     {
       "id": "overdose-related-911-responses",
@@ -2119,7 +2121,7 @@
       "sourceUrl": "https://data.sfgov.org/d/ed3a-sn39",
       "datasetId": "ed3a-sn39",
       "baseline": 292,
-      "latest": 216,
+      "latest": 102,
       "direction": "down_is_good",
       "observations": [
         {
@@ -2181,11 +2183,35 @@
         {
           "date": "2026-03-01",
           "value": 216
+        },
+        {
+          "date": "2026-04-01",
+          "value": 14
+        },
+        {
+          "date": "2026-06-01",
+          "value": 162
+        },
+        {
+          "date": "2026-07-01",
+          "value": 191
+        },
+        {
+          "date": "2026-08-01",
+          "value": 249
+        },
+        {
+          "date": "2026-09-01",
+          "value": 217
+        },
+        {
+          "date": "2026-10-01",
+          "value": 102
         }
       ],
       "status": "active",
       "methodology": "DataSF Overdose-Related 911 Responses by Emergency Medical Services",
-      "lastRefreshed": "2026-12-10T14:34:09.667Z",
+      "lastRefreshed": "2026-12-13T13:34:24.832Z",
       "evidenceSourceIds": [
         "datasf-overdose-related-911-responses"
       ]
@@ -2236,7 +2262,7 @@
       ],
       "datasetId": "ubf6-e57x",
       "methodology": "DataSF San Francisco Department of Public Health Substance Use Services",
-      "lastRefreshed": "2026-12-10T14:34:09.667Z"
+      "lastRefreshed": "2026-12-13T13:34:24.832Z"
     },
     {
       "id": "housing-permits-issued",
@@ -2251,7 +2277,7 @@
       ],
       "status": "active",
       "baseline": 1422,
-      "latest": 258,
+      "latest": 330,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2347,12 +2373,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 258
+          "value": 330
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits, deduplicated by permit_number for issued residential proposed_use records",
-      "lastRefreshed": "2026-12-10T14:34:09.667Z"
+      "lastRefreshed": "2026-12-13T13:34:24.832Z"
     },
     {
       "id": "housing-units-proposed-in-issued-permits",
@@ -2367,7 +2393,7 @@
       ],
       "status": "active",
       "baseline": 696,
-      "latest": 197,
+      "latest": 201,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2463,12 +2489,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 197
+          "value": 201
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits proposed_units minus existing_units for issued residential permits, deduplicated by permit_number",
-      "lastRefreshed": "2026-12-10T14:34:09.667Z"
+      "lastRefreshed": "2026-12-13T13:34:24.832Z"
     },
     {
       "id": "downtown-office-vacancy-rate",
@@ -2487,7 +2513,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "SF.gov Office Vacancy Rate identifies a public downtown recovery indicator, but its stable DataSF API endpoint still needs schema verification",
-      "lastRefreshed": "2026-12-10T14:34:09.667Z"
+      "lastRefreshed": "2026-12-13T13:34:24.832Z"
     }
   ],
   "topics": [
