@@ -4,7 +4,7 @@
     "role": "Mayor of San Francisco",
     "jurisdiction": "San Francisco, California",
     "trackingSince": "2025-01-08",
-    "lastUpdated": "2026-12-13T13:34:24.958Z",
+    "lastUpdated": "2026-12-16T11:47:31.757Z",
     "trackingMode": "balanced",
     "dataPolicy": "Uses balanced source collection plus public San Francisco datasets only. No approval ratings and no fabricated metric, status, or progress values."
   },
@@ -242,6 +242,92 @@
       "scrapeStatus": "scraped"
     },
     {
+      "id": "s-f-supervisor-asks-to-divert-12-8m-toward-homeless-families-mission-local-2026-",
+      "title": "S.F. supervisor asks to divert $12.8M toward homeless families - Mission Local",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3FoVklRVEJtZHFQVnNtUlpWM0ZiYnAtclB0THF3bmpJYzBPcnJSSHdBeEozNlBicEhUMFRXeDZKam81dG1aOWxnS0pPVi1uSjFySm5RSm1xTVR6NlJ6R1pUMEh2VDFYc1Iwb09wbVc4RWZjOHozalFTYzdDZTlPa0psdnpWcjA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3FoVklRVEJtZHFQVnNtUlpWM0ZiYnAtclB0THF3bmpJYzBPcnJSSHdBeEozNlBicEhUMFRXeDZKam81dG1aOWxnS0pPVi1uSjFySm5RSm1xTVR6NlJ6R1pUMEh2VDFYc1Iwb09wbVc4RWZjOHozalFTYzdDZTlPa0psdnpWcjA?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-12-16",
+      "topic": "homelessness",
+      "summary": "S.F. supervisor asks to divert $12.8M toward homeless families Mission Local",
+      "confidence": 0.78,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
+    },
+    {
+      "id": "sf-mayor-friends-speak-out-after-off-duty-federal-officer-fatally-shoots-paraedu",
+      "title": "SF mayor, friends speak out after off-duty federal officer fatally shoots paraeducator - NBC Bay Area",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOEo1eG05VzB4dlhrajY2S0V5OXVIY050TTlYWl8zYTBURkplc2trQWJybTB3dUlhR1U2WFRMQS13eDJiVU1mM1h6NUc4QTFNcXU4cVVWdFo2LTZNVk9OUTUwSWtoOVhlY3l4QUJ2M1VhVlhCTDNGcHpLQkRPM1ViaVVXOF9nSHUzRnBVdUxwNXIzOHpNWU5jMW9fUXVSWl8ydEdkVGhZWHdNUkR2dlHSAbYBQVVfeXFMUC10aGR2U0Izd0ItYVl5T3ZaaDVfaGZlbjlVeUdka1AtSGhaOTg3NnpET2JrcXl5NkpTYkFXOVlNOENYVy1mNlRTS2Zic2RFNGlKeFFrT3lMelp2Q01EV2lzMTN2c1FwaXNYOGhzV2lQRHQzZmZVNmpwb1otaGNGVE9lTmxwTWo0WE53SmtNd0ZLSDdaWXF1cWUtVHpveXhHVzZ5NEotTXQzdFNHaXZ3ODVxWkxNV2c?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOEo1eG05VzB4dlhrajY2S0V5OXVIY050TTlYWl8zYTBURkplc2trQWJybTB3dUlhR1U2WFRMQS13eDJiVU1mM1h6NUc4QTFNcXU4cVVWdFo2LTZNVk9OUTUwSWtoOVhlY3l4QUJ2M1VhVlhCTDNGcHpLQkRPM1ViaVVXOF9nSHUzRnBVdUxwNXIzOHpNWU5jMW9fUXVSWl8ydEdkVGhZWHdNUkR2dlHSAbYBQVVfeXFMUC10aGR2U0Izd0ItYVl5T3ZaaDVfaGZlbjlVeUdka1AtSGhaOTg3NnpET2JrcXl5NkpTYkFXOVlNOENYVy1mNlRTS2Zic2RFNGlKeFFrT3lMelp2Q01EV2lzMTN2c1FwaXNYOGhzV2lQRHQzZmZVNmpwb1otaGNGVE9lTmxwTWo0WE53SmtNd0ZLSDdaWXF1cWUtVHpveXhHVzZ5NEotTXQzdFNHaXZ3ODVxWkxNV2c?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-12-15",
+      "topic": "economy",
+      "summary": "SF mayor, friends speak out after off-duty federal officer fatally shoots paraeducator NBC Bay Area",
+      "confidence": 0.78,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
+    },
+    {
+      "id": "mayor-lurie-wants-voters-to-rejigger-homeless-spending-mandates-2026-12-15",
+      "title": "Mayor Lurie wants voters to rejigger homeless-spending mandates",
+      "sourceType": "news",
+      "url": "https://missionlocal.org/2026/12/san-francisco-homeless-fund-proposal-proposition-c/",
+      "discoveryUrl": "https://missionlocal.org/feed/",
+      "discoverySource": "Mission Local",
+      "publisher": "Mission Local",
+      "publishedAt": "2026-12-15",
+      "topic": "homelessness",
+      "summary": "San Francisco voted to create a fund to address homelessness in 2018. Now, Mayor Lurie wants voters to change how that fund is spent.",
+      "confidence": 0.82,
+      "excerpt": "Mayor Daniel Lurie said on Monday that he is proposing to change how the city uses its homeless funds to focus more on temporary solutions, like rental assistance and legal aid, and less on permanent supportive housing. The move will specifically affect funds first approved by voters in 2018 when they passed Proposition C , the “Our City, Our Home” initiative. Those funds grow every year, and are expected to accumulate $900 million over the next two years, according to projections from the Controller’s Office . Prop. C taxes high-earning San Francisco businesses to create a dedicated fund for the city to spend on fighting homelessness — the money focused on offering permanent supportive housing and mental health and substance-abuse services. We're more than halfway to our goal! Donate today — keep us free It was a monumental political battle at the time that saw the likes of Salesforce CEO Marc Benioff and then-Mayor London Breed squaring off ; Benioff was for the measure, Breed and other tech giants were against it. Millions of dollars flowed into the campaign on both sides. Eight years later, Lurie, alongside District 8 Supervisor-elect Gary McCoy, is proposing to loosen the restrictions on how Prop. C funds are used. He said Prop. C has not evolved to keep up with the unique issues that San Francisco now faces, and that funds could be used “more wisely” to prevent homelessness before it starts. Lurie said fatal fentanyl overdoses have increased, for example, and so has the cost of housing. “We cannot let rules written in a different era prevent us from addressing the challenges San Franciscans face right now,” Lurie said. The proposal aims to shift funds toward rental assistance and legal services to fight unlawful evictions. Currently, at least half of the funds...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "s-f-breaks-ground-on-40-million-embarcadero-waterfront-park-san-francisco-chroni",
+      "title": "S.F. breaks ground on $40 million Embarcadero waterfront park - San Francisco Chronicle",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXl3Tk01cm83RExEQ3RRTzFybGxMQWtTWnV0LXNMakJ6XzZpSXVsOXVHUzR3Vk4zZDNQZGlZalFqaFItLWhwUVBxRllMWThtSE42ZlJrNndONENZN2tlNVZkdE5WUFozc1RFQ2dzcUZNME1QTUdsQnZXLW1wTmhScXVZOE5hZkFNcTkyOWlmZl9TSGdCTkE?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXl3Tk01cm83RExEQ3RRTzFybGxMQWtTWnV0LXNMakJ6XzZpSXVsOXVHUzR3Vk4zZDNQZGlZalFqaFItLWhwUVBxRllMWThtSE42ZlJrNndONENZN2tlNVZkdE5WUFozc1RFQ2dzcUZNME1QTUdsQnZXLW1wTmhScXVZOE5hZkFNcTkyOWlmZl9TSGdCTkE?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-12-14",
+      "topic": "city_government",
+      "summary": "S.F. breaks ground on $40 million Embarcadero waterfront park San Francisco Chronicle",
+      "confidence": 0.68,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
+    },
+    {
+      "id": "grief-grips-2-sf-schools-after-federal-officer-fatally-shoots-educator-olivia-ki",
+      "title": "Client Challenge",
+      "sourceType": "news",
+      "url": "https://www.sfgate.com/bayarea/article/sf-cbp-road-rage-22581025.php",
+      "discoveryUrl": "https://www.sfgate.com/bayarea/feed/San-Francisco-Bay-Area-News-429.php",
+      "discoverySource": "SFGATE Bay Area",
+      "publisher": "SFGATE Bay Area",
+      "publishedAt": "2026-12-14",
+      "topic": "economy",
+      "summary": "Client Challenge JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+      "confidence": 0.8,
+      "excerpt": "Client Challenge JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "the-mckinsey-mafia-how-lurie-brought-the-consultant-class-to-city-hall-the-san-f",
+      "title": "The McKinsey Mafia: How Lurie brought the consultant class to City Hall - The San Francisco Standard",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3M5V2NFaXRSOGxLTDVPUzlMN3J6aHpCQnhjalBYcUZPcnBlRzJCMjRPTXd6X2RVUUJyVnpzeERNd3UwbDNKMmk4WDNHLWtVbHczdFdpRjJmWUVGZFN5b0QzZHdsZFBFM2lUV2pwTHpIaDVyaVJBVENIR0tDSHJkcEc2MnY5VDA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3M5V2NFaXRSOGxLTDVPUzlMN3J6aHpCQnhjalBYcUZPcnBlRzJCMjRPTXd6X2RVUUJyVnpzeERNd3UwbDNKMmk4WDNHLWtVbHczdFdpRjJmWUVGZFN5b0QzZHdsZFBFM2lUV2pwTHpIaDVyaVJBVENIR0tDSHJkcEc2MnY5VDA?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-12-10",
+      "topic": "city_government",
+      "summary": "The McKinsey Mafia: How Lurie brought the consultant class to City Hall The San Francisco Standard",
+      "confidence": 0.68,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
+    },
+    {
       "id": "sf-seeks-300-million-in-budget-cuts-as-mayor-pushes-tax-breaks-for-multimillion-",
       "title": "SF Seeks $300 Million In Budget Cuts as Mayor Pushes Tax Breaks for Multimillion-Dollar Property Deals",
       "sourceType": "news",
@@ -253,6 +339,20 @@
       "topic": "city_government",
       "summary": "A software outage delayed a vote on SFs controversial BUILD Act, which would cut taxes on property sales over $10 million, as Mayor Lurie simultaneously asks city departments to cut $300 million in spending over the next two years.",
       "confidence": 0.78
+    },
+    {
+      "id": "sf-mayor-proposes-criminal-penalties-for-misuse-of-license-plate-reader-data-sfi",
+      "title": "SF Mayor Proposes Criminal Penalties for Misuse of License Plate Reader Data - SFist",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjBJckFyYkhfY0ZMUzU2RkRlM2Y4WGFrYnZCYi1kNmRoSHFxc3VUb015V3BMWkVmNzhBVUVwQTRjTUx5b3JOTWc5cURxVmsxeW5CRFVESFJXZW5hd3BfWUhkeGt5NHVsc2RyMFVFajFzWnhyNnBPTWp4ZXJ3Y3BRNkxQMXVIZ0pFZHJ4bVBmM1FwY1dsc2RNMTdZWGQwc0lFa3NidnVDbjZqUQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjBJckFyYkhfY0ZMUzU2RkRlM2Y4WGFrYnZCYi1kNmRoSHFxc3VUb015V3BMWkVmNzhBVUVwQTRjTUx5b3JOTWc5cURxVmsxeW5CRFVESFJXZW5hd3BfWUhkeGt5NHVsc2RyMFVFajFzWnhyNnBPTWp4ZXJ3Y3BRNkxQMXVIZ0pFZHJ4bVBmM1FwY1dsc2RNMTdZWGQwc0lFa3NidnVDbjZqUQ?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-12-08",
+      "topic": "city_government",
+      "summary": "SF Mayor Proposes Criminal Penalties for Misuse of License Plate Reader Data SFist",
+      "confidence": 0.68,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
     },
     {
       "id": "mayor-lurie-extends-el-ni-o-emergency-opens-500k-fund-for-flood-damage-2026-12-0",
@@ -318,6 +418,20 @@
       "scrapeStatus": "scraped"
     },
     {
+      "id": "mayor-daniel-lurie-breaks-ground-on-transformation-of-chinatown-s-historic-ports",
+      "title": "Mayor Daniel Lurie Breaks Ground on Transformation of Chinatown's Historic Portsmouth Square - San Francisco Recreation and Parks (.gov)",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mNHBNNEEzYnk4R1p1TDhKWFNmTXhnVThYbG9rR0xlSnp4c0k1ZjI1Y3dXRUZGOC1IY2lic3NnR1dPamJvQXVhSkhPQ3hQcjY5b1QxNm1hSEcyZU9Y?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mNHBNNEEzYnk4R1p1TDhKWFNmTXhnVThYbG9rR0xlSnp4c0k1ZjI1Y3dXRUZGOC1IY2lic3NnR1dPamJvQXVhSkhPQ3hQcjY5b1QxNm1hSEcyZU9Y?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-12-05",
+      "topic": "city_government",
+      "summary": "Mayor Daniel Lurie Breaks Ground on Transformation of Chinatown's Historic Portsmouth Square San Francisco Recreation and Parks (.gov)",
+      "confidence": 0.68,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
+    },
+    {
       "id": "mayor-lurie-takes-next-step-to-support-san-francisco-babies-and-families-expandi",
       "title": "Mayor Lurie Takes Next Step to Support San Francisco Babies and Families, Expanding Access to Care and Resources for New Parents | SF.gov",
       "sourceType": "official",
@@ -340,6 +454,20 @@
       "confidence": 0.9,
       "excerpt": "news Mayor Lurie Opens 124 New Affordable Homes for Veterans at 1035 Van Ness Avenue Office of the Mayor New Nancy Pelosi Veterans Community Turns Vacant Building into Permanent Housing and Services for Formerly Homeless Veterans; Builds on Mayor Lurie’s Work to Build Affordable Housing, Support San Francisco’s Veterans December 4, 2026 SAN FRANCISCO – Mayor Daniel Lurie today celebrated the grand opening of the Nancy Pelosi Veterans Community at 1035 Van Ness Avenue, a permanent supportive housing development offering 124 permanently affordable studio apartments for formerly homeless and low-income veterans. The project transformed a vacant former assisted living facility into new affordable housing in less than 18 months. This opening builds on Mayor Lurie’s work to expand affordable housing through his Family Opportunity Agenda . His Family Zoning plan is driving new housing creation, while PermitSF is speeding up permitting to get housing built faster and Proposition C, approved by voters in November, will more than double the city&#x27;s investment in affordable housing . In recent months, Mayor Lurie has opened new affordable homes in Bayview-Hunters Point , the Mission , Hayes Valley , and Haight-Ashbury while breaking ground on 100% affordable artist housing on Market Street and 7,200 homes at the former Candlestick Park stadium site. He has also introduced legislation to unlock 2,400 new homes in the Fillmore and recently celebrated new funding that will deliver 60 affordable homes for veterans . “We have a responsibility to make sure those who have served our communities and our country have a safe place to call home. Today, we are taking another step toward ensuring every veteran has the stability and care they deserve,” said Mayor Lurie . “By transforming...",
       "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-announces-new-season-of-free-live-music-food-trucks-in-civic-center-",
+      "title": "Mayor Lurie Announces New Season of Free Live Music, Food Trucks in Civic Center - San Francisco Recreation and Parks (.gov)",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KQWFZMFBKMThaMHc4QW1fQU55YURNUTZ6VVN6M1d1NzJMUGdkdkZ5emY1WUF0ejA5Q2xNM2xEVWNfR2F5Undhclg3TFkxRUNpb2Q3a2JJVDJqUWF3VGxj?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KQWFZMFBKMThaMHc4QW1fQU55YURNUTZ6VVN6M1d1NzJMUGdkdkZ5emY1WUF0ejA5Q2xNM2xEVWNfR2F5Undhclg3TFkxRUNpb2Q3a2JJVDJqUWF3VGxj?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-12-03",
+      "topic": "city_government",
+      "summary": "Mayor Lurie Announces New Season of Free Live Music, Food Trucks in Civic Center San Francisco Recreation and Parks (.gov)",
+      "confidence": 0.68,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
     },
     {
       "id": "mayor-lurie-appoints-rachel-peterson-as-general-manager-of-san-francisco-public-",
@@ -465,6 +593,20 @@
       "scrapeStatus": "scraped"
     },
     {
+      "id": "waymo-to-pause-service-in-san-francisco-due-to-storms-high-tides-nbc-bay-area-20",
+      "title": "Waymo to pause service in San Francisco due to storms, high tides - NBC Bay Area",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDFfQlNEam8xZmQ5b3MtMGhSbWtOYmpHNTZQelc4elN1cUREbUxJYzVBRkNzUjFSMVBWT3dRYkRtdFh0Y2s2UEJ3OWhsMmVpUmFETy1YLWVJVjZwamRtSWJJelZlZXZfYUNzZUZHVXBDejFxdFMxWVFpYTZzYmxKYmNB0gGKAUFVX3lxTFBnbDJ0UE9kR3NBdmRPUncxVWN0RFR2S3VPZXpvdXEyMUgxVmhRaU0ybkh4SHhicE9LbWk5QVNsNlNIa1pNejZobl9MREJ3SlJLWm1jM213ZEVMOFozNDBCc00weFJ6UE9jRWxBN3NhUC1DOG52aGtEZ1FfNUQ2WVkyYUJtM3d5ZElqQQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDFfQlNEam8xZmQ5b3MtMGhSbWtOYmpHNTZQelc4elN1cUREbUxJYzVBRkNzUjFSMVBWT3dRYkRtdFh0Y2s2UEJ3OWhsMmVpUmFETy1YLWVJVjZwamRtSWJJelZlZXZfYUNzZUZHVXBDejFxdFMxWVFpYTZzYmxKYmNB0gGKAUFVX3lxTFBnbDJ0UE9kR3NBdmRPUncxVWN0RFR2S3VPZXpvdXEyMUgxVmhRaU0ybkh4SHhicE9LbWk5QVNsNlNIa1pNejZobl9MREJ3SlJLWm1jM213ZEVMOFozNDBCc00weFJ6UE9jRWxBN3NhUC1DOG52aGtEZ1FfNUQ2WVkyYUJtM3d5ZElqQQ?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-11-22",
+      "topic": "city_government",
+      "summary": "Waymo to pause service in San Francisco due to storms, high tides NBC Bay Area",
+      "confidence": 0.68,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
+    },
+    {
       "id": "lurie-warns-residents-of-record-tide-levels-advises-avoiding-travel-next-week-20",
       "title": "Lurie Warns Residents of Record Tide Levels, Advises Avoiding Travel Next Week",
       "sourceType": "news",
@@ -532,6 +674,20 @@
       "confidence": 0.82,
       "excerpt": "After setting aside a proposal earlier this year, Supervisor Bilal Mahmood and San Francisco Mayor Daniel Lurie are resurrecting a plan to cut taxes on the sale of real estate worth $10 million or more, they announced Thursday. Under the revamped proposal, transfers of real estate worth between $10 million and $25 million will be taxed at 3.5% instead of 5.5%. Transfers of $25 million or more would be taxed at 4% instead of 6%. The tax cut is slightly less than what was originally proposed in February: Cutting to 2.75% and 3%, respectively. Mahmood says that, this time, he has the votes for the tax cut to pass the Board of Supervisors, and expects that it will do so before the end of the year. We have a $130,000 match! Double your gift! The hope is that passing the transfer tax cut will help kickstart housing development. Currently, the city has almost 88,000 housing units that are planned for but aren’t getting built. Developers say that is because they cannot secure the loans they need to break ground. The transfer tax, they add, makes getting those loans more difficult, because investors fronting the money regain their investment when the building is sold, and need the profit margin to be high enough to be willing to take the risk of loaning out money. “Builders tell us that the current 6% transfer tax is the single biggest barrier to new housing that’s within the city’s control,” said Corey Smith, executive director of Housing Action Coalition, a housing industry advocacy group. The proposal also seeks to lower costs for developers in other ways. The first time a newly constructed building with three or more housing units is sold, it would be exempt from the tax entirely. “Development agreement” projects — large new housing complexes, such as the plans to develop...",
       "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-moves-to-merge-sf-s-planning-and-building-departments-sfist-2026-11-18",
+      "title": "Mayor Moves to Merge SF's Planning and Building Departments - SFist",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXM5Tm5zMkpnRDRCTUk0bGs2UDNLODhVNGtGWkVFTE5HbEdTbFlKZTl1V2RuUmpIZ0UxeWFuNjlxV01xN2UwcE5nMmd3dUFZNjI5WjhqSFZXNWdFcEM2SVA5XzNfeVlXZWN0dzRWd0Zud2RuY3JPTjJTUl8yYUtwQzJRT3g1VGE4bEY4M1JLZmo0UQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXM5Tm5zMkpnRDRCTUk0bGs2UDNLODhVNGtGWkVFTE5HbEdTbFlKZTl1V2RuUmpIZ0UxeWFuNjlxV01xN2UwcE5nMmd3dUFZNjI5WjhqSFZXNWdFcEM2SVA5XzNfeVlXZWN0dzRWd0Zud2RuY3JPTjJTUl8yYUtwQzJRT3g1VGE4bEY4M1JLZmo0UQ?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-11-18",
+      "topic": "housing",
+      "summary": "Mayor Moves to Merge SF's Planning and Building Departments SFist",
+      "confidence": 0.78,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
     },
     {
       "id": "mayor-lurie-unveils-department-of-planning-and-building-to-build-housing-issue-p",
@@ -693,6 +849,20 @@
       "confidence": 0.82,
       "excerpt": "Mayor Daniel Lurie and City Administrator Carmen Chu today announced their first use of the expanded power granted to them by voters in last week’s election: creating citywide rules for signing contracts. Proposition E, which is currently leading 64-36 with virtually all votes counted, grants the city administrator the sole authority to make changes to how the city grants contracts. Contracting represents a significant portion of the budget — $6 billion every year out of a budget of $17 billion. Some of these purchases are for items that any workplace needs — toilet paper , computers, Microsoft Teams — while other contracts are for core city functions. Many of the city’s homelessness and street condition workers are hired through contracts, for instance, including the ambassadors tasked with monitoring the streets surrounding 16th and Mission . We have a $100,000 match! Double your gift! With so much money in play, the city has rules to ensure that it is properly spent. But the current guidelines are insufficient, Lurie said, because they are “scattered across different sections of city law, and the rules can vary — leaving room for corruption and abuse.” This legislation, Lurie added, is “the first step toward centralizing and depoliticizing contracting so it serves San Franciscans, not insiders” — repeating the term he deployed, repeatedly, during the $14.5 million, privately funded campaign that led to the overwhelming passage of the mayor’s charter package. “Every day, dedicated public servants make decisions about how San Francisco spends taxpayer dollars,” Chu said. “They deserve clear rules, practical guidance, and the confidence to speak up when something doesn’t seem right.” Lurie’s own administration has been criticized for its contracting decisions. In Oct...",
       "scrapeStatus": "scraped"
+    },
+    {
+      "id": "airbnb-exec-donates-100-million-to-san-francisco-parks-in-record-gift-to-city-kq",
+      "title": "Airbnb Exec Donates $100 Million to San Francisco Parks in Record Gift to City - KQED",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQTJocG5VS2laSndkX2lScDF4ZkNoV2RqLWlBcTMyaDJSTWdBY1FQNkUwZHNkUjhIdTItOHlNVV9ScmFucmcxaC1hbmdILVJudTBVNXhTYnRhUHVNTnUwQVg4RFlaUXZGdEdCa2ZIVW8zUi1VVkhGYlVCRTlQR2ViU1JmSnBsS2dvSDNDZFk0OGt3eF9HNzVIRDJFVXh1X3Jkc1FDemxCR2FwMnpULXFheVpB?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQTJocG5VS2laSndkX2lScDF4ZkNoV2RqLWlBcTMyaDJSTWdBY1FQNkUwZHNkUjhIdTItOHlNVV9ScmFucmcxaC1hbmdILVJudTBVNXhTYnRhUHVNTnUwQVg4RFlaUXZGdEdCa2ZIVW8zUi1VVkhGYlVCRTlQR2ViU1JmSnBsS2dvSDNDZFk0OGt3eF9HNzVIRDJFVXh1X3Jkc1FDemxCR2FwMnpULXFheVpB?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-11-09",
+      "topic": "city_government",
+      "summary": "Airbnb Exec Donates $100 Million to San Francisco Parks in Record Gift to City KQED",
+      "confidence": 0.68,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
     },
     {
       "id": "mayor-lurie-announces-100-million-gift-to-san-francisco-parks-from-brian-chesky-",
@@ -1266,6 +1436,20 @@
       "scrapeStatus": "scraped"
     },
     {
+      "id": "san-francisco-keeps-its-flock-cameras-with-new-restrictions-kqed-2026-09-30",
+      "title": "San Francisco Keeps Its Flock Cameras, With New Restrictions - KQED",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWXZkWUI4R21GY2hCVG85MmppRFJ1aE1ONjFNaE1qUEJaczBGMllrT2Z2dHU4VGhFZ09PbFNtb3FoSk81XzF2M1FXSXdSUWdYeTdvbjhLTzlGZDJZTkVYR0VBS3RNSTF0dGowQ2JqVE94QU43Mng2WllIaTMxdURNSzRTcXBSTjUyZzFYOGpyVFRvX0h2SUtZYzBR?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWXZkWUI4R21GY2hCVG85MmppRFJ1aE1ONjFNaE1qUEJaczBGMllrT2Z2dHU4VGhFZ09PbFNtb3FoSk81XzF2M1FXSXdSUWdYeTdvbjhLTzlGZDJZTkVYR0VBS3RNSTF0dGowQ2JqVE94QU43Mng2WllIaTMxdURNSzRTcXBSTjUyZzFYOGpyVFRvX0h2SUtZYzBR?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-09-30",
+      "topic": "city_government",
+      "summary": "San Francisco Keeps Its Flock Cameras, With New Restrictions KQED",
+      "confidence": 0.68,
+      "resolveStatus": "fetch_failed",
+      "resolveError": "429 Too Many Requests"
+    },
+    {
       "id": "mayor-lurie-celebrates-new-state-law-to-support-domestic-violence-survivors-http",
       "title": "Mayor Lurie Celebrates New State Law to Support Domestic Violence Survivors | SF.gov",
       "sourceType": "official",
@@ -1425,193 +1609,6 @@
       "summary": "This week’s question: How would you rate Daniel Lurie’s performance as mayor so far? Would you support him for reelection?",
       "confidence": 0.82,
       "excerpt": "Welcome back to our “Meet the Candidates” series, where the congressional candidates respond to a question in 100 words or less. Answers will be published every Monday. CA-11, the congressional district that Connie Chan and Scott Wiener are running to represent, includes most of San Francisco. Some southern neighborhoods (the Excelsior, Portola, Visitacion Valley and Ingleside) are a part of a neighboring district. What do the two San Francisco congressional candidates think of our mayor? That’s what we asked them this week. Whoever replaces Nancy Pelosi as the city’s representative will work with the mayor at times. Though Mayor Daniel Lurie is more ideologically aligned with Scott Wiener, he has not (yet) endorsed either candidate in the race. This week’s question: How would you rate Daniel Lurie’s performance as mayor so far? Would you support him for reelection? (The candidates are color coded based on the second question.) Mission Local color codes the answers to yes/no questions. A green background means the candidate answered yes, a red background means no, and a yellow background means that the candidate dodged the question. Answered yes Answered no Answered ambiguously Scott Wiener Job : San Francisco's State Senator Age : 56 Residency : Homeowner, moved to San Francisco in 1997 Transportation : Public transit and walking Education : Bachelor’s degree from Duke, law degree from Harvard Languages : English, Spanish Mayor Lurie is doing a phenomenal job shepherding our city’s strong recovery from the pandemic. The Mayor and I partner closely on street conditions and public safety, housing, and funding for Muni, BART, and Caltrain to prevent service cuts. The Mayor is an invaluable partner, and he has my support . When I get to Congress, I’ll continue to partne...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "new-state-law-raises-penalties-for-participating-in-sideshows-2026-09-21",
-      "title": "New State Law Raises Penalties for Participating In Sideshows",
-      "sourceType": "news",
-      "url": "https://sfist.com/2026/09/21/new-state-law-raises-penalties-for-participating-in-sideshows/",
-      "discoveryUrl": "https://sfist.com/rss/",
-      "discoverySource": "SFist",
-      "publisher": "SFist",
-      "publishedAt": "2026-09-21",
-      "topic": "public_safety",
-      "summary": "An Assembly bill introduced by Assemblymember Catherine Stefani that was endorsed by SF Mayor Daniel Lurie has now been signed into law, providing fines and penalties statewide for engaging in sideshow activity.",
-      "confidence": 0.8,
-      "excerpt": "SF News New State Law Raises Penalties for Participating In Sideshows By Jay Barmann • September 21, 2026 · 1:53 PM PDT • 2 min read X Facebook Copy link An Assembly bill introduced by Assemblymember Catherine Stefani that was endorsed by SF Mayor Daniel Lurie has now been signed into law, providing fines and penalties statewide for engaging in sideshow activity. There is now a patchwork of local laws around the Bay Area region meant to discourage illegal sideshows and penalize their participants — none of which have necessarily worked in any longterm way. Now a state law, just signed by Governor Gavin Newsom, raises the stakes somewhat for sideshow participants and extends penalties to dirtbikes and motorcycles as well. The governor's office announced the signing of AB 1588 on Sunday, which was celebrated by Mayor Daniel Lurie and Assemblymember and former SF supervisor Catherine Stefani. \"Crime numbers are down across the city, but numbers don't mean anything if San Franciscans don’t feel safe, and stopping sideshows will help both,\" Lurie said in a statement . \"With this new law, we are sending a clear message: Dangerous sideshows have no place in our neighborhoods, and we will use every tool available to stop them.\" SFPD Chief Derrick Lew added in a statement that his \"officers will continue to work diligently to crack down on sideshow and stunt driving and follow up on investigations to impound vehicles and hold perpetrators accountable.\" And Stefani added, \"Sideshows are dangerous, reckless, and can turn deadly in an instant. AB 1588 makes sure people who repeatedly put our communities at risk face real consequences. I am grateful to Governor Newsom for signing this bill and to Mayor Lurie for working with me to make our streets safer.\" AB 1588 expands upon exi...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "newsom-signs-san-francisco-mayor-lurie-backed-bill-toughening-sideshow-penalties",
-      "title": "Newsom signs San Francisco Mayor Lurie-backed bill toughening sideshow penalties",
-      "sourceType": "news",
-      "url": "https://www.cbsnews.com/sanfrancisco/news/sideshow-crackdown-gov-newsom-signs-ab1588-backed-by-san-francisco-mayor-lurie/",
-      "discoveryUrl": "https://www.cbsnews.com/sanfrancisco/latest/rss/main",
-      "discoverySource": "CBS San Francisco",
-      "publisher": "CBS San Francisco",
-      "publishedAt": "2026-09-21",
-      "topic": "public_safety",
-      "summary": "A bill supported by San Francisco lawmakers that toughens penalties for drivers participating in sideshows across California has been signed into law by Gov. Gavin Newsom.",
-      "confidence": 0.8,
-      "excerpt": "A bill supported by San Francisco lawmakers that toughens penalties for drivers participating in sideshows across California has been signed into law by Gov. Gavin Newsom.On Sunday, the governor's office announced the signing of Assembly Bill 1588, which was authored by Asm. Catherine Stefani (D-San Francisco) and sponsored by Mayor Daniel Lurie, who partnered with the legislator on the bill earlier this year. \"Sideshows are dangerous, reckless, and can turn deadly in an instant,\" Stefani said in a statement. \"AB 1588 makes sure people who repeatedly put our communities at risk face real consequences.\"Lurie said, \"Crime numbers are down across the city, but numbers don't mean anything if San Franciscans don't feel safe, and stopping sideshows will help both.\" The mayor added, \"With this new law, we are sending a clear message: Dangerous sideshows have no place in our neighborhoods, and we will use every tool available to stop them.\"Late last year, Lurie signed a bill increasing fines from misdemeanor sideshow offenses in the city from $500 to $1,000.According to supporters, the measure gives law enforcement additional tools to crack down on drivers who participate in sideshows and increases penalties for repeat offenders. Among the provisions is adding motorbikes and dirt bikes to the sideshow framework, which closes enforcement gaps when unlicensed dirt bikes without plates are used to perform stunts. The measure also aligns sideshow penalties with those of street racing and makes serious bodily injury caused by a sideshow driver eligible for a felony. Vehicles used in sideshows can also be impounded for an additional 30 days upon conviction.Along with San Francisco officials, traffic safety advocates, AAA and law enforcement agencies across the state supported AB 1...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-s-office-apologizes-for-appointing-only-private-school-kids-to-youth",
-      "title": "Mayor Lurie's office apologizes for appointing only private school kids to Youth Commission",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/09/san-francisco-daniel-lurie-youth-commission-apology/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-09-19",
-      "topic": "homelessness",
-      "summary": "The mayor's office said it would do better in the future, and called the appointments an \"oversight.\"",
-      "confidence": 0.82,
-      "excerpt": "Mayor Daniel Lurie’s office has apologized after a Mission Local story revealed that the mayor had only appointed private school students to the city’s youth commission. About 70 percent of San Francisco students go to public schools, including over 2,000 who are homeless. Mayor Daniel Lurie gets to appoint six young people to the San Francisco Youth Commission, a 17-member body. All six mayoral appointees this year attend private schools. “This was an oversight, and it should not take away from the engaged, committed students who were appointed,” read a statement from the mayor’s office. Comment in a school district Facebook group. “The Mayor’s Office is responsible for roughly 500 commissioners citywide and appoints about 100 each year,” the email continued. The mayoral appointees to the Youth Commission represented “a range of demographics.” “Going forward, we will be more intentional about ensuring SFUSD representation across our commissions, reflecting our deep commitment to our partnership with the SFUSD community.” The story drew attention and criticism about the mayor being “ out of touch ” after it was published on Wednesday. Parents were “very upset,” “angered” and felt “it brought up the larger issue of how close San Francisco leaders are to the public schools,” said Rebecca Kee, the executive director of the San Francisco Parent Coalition, a parent-led advocacy group. Records obtained by Mission Local going back to 2016-17 revealed that no mayor in that time appointed only private school students to the Youth Commission. You're using an ad blocker . That's OK. Mission Local is a nonprofit newsroom. We rely on readers to support our free reporting. Subscribe to our free newsletter and support us a better way. Pick at least one newsletter to subscribe. Subs...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-x27-s-statement-on-independent-analysis-showing-muni-funding-measure",
-      "title": "Mayor Lurie&#x27;s Statement on Independent Analysis Showing Muni Funding Measure Will Boost San Francisco&#x27;s Economic Recovery | SF.gov",
-      "sourceType": "official",
-      "url": "https://www.sf.gov/news-mayor-luries-statement-on-independent-analysis-showing-muni-funding-measure-will-boost-san-franciscos-economic-recovery/",
-      "publishedAt": "2026-09-16",
-      "topic": "economy",
-      "summary": "Measure Could Create More Than 1,400 Jobs, While Service Cuts Would Hurt Job Creation and San Franciscans’ Quality of Life",
-      "confidence": 0.9,
-      "excerpt": "news Mayor Lurie&#x27;s Statement on Independent Analysis Showing Muni Funding Measure Will Boost San Francisco&#x27;s Economic Recovery Office of the Mayor Measure Could Create More Than 1,400 Jobs, While Service Cuts Would Hurt Job Creation and San Franciscans’ Quality of Life September 16, 2026 SAN FRANCISCO – Mayor Daniel Lurie today released the following statement in response to a new independent analysis showing that Proposition H, the Muni funding measure on November’s ballot, would grow San Francisco’s economy and support the city’s economic recovery: “Public transit is helping to drive San Francisco’s economic recovery, and this independent analysis shows that strengthening Muni will help keep us moving forward. “The economic impacts of Prop. H are clear: more jobs, more customers visiting local businesses, and more economic opportunities across our city. Over the next 15 years, we could see more than 1,400 new jobs created and hundreds of millions of dollars injected into our economy. “The alternative is devastating Muni cuts, more traffic congestion, and longer commutes. San Franciscans would spend an extra 15,000 hours sitting in traffic on the way to work or school every weekday—costing residents more than $100 million a year. “Safe, affordable, reliable transit gets our kids to school, people to work, and our seniors to the grocery store. It connects our neighborhoods and makes it possible for people to put down roots here. As we make critical investments in Muni, we will continue to make it more accountable and more reliable so we can serve every San Franciscan.”",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "san-francisco-mayor-backs-prop-h-as-muni-faces-307m-budget-shortfall-2026-09-16",
-      "title": "San Francisco mayor backs Prop H as Muni faces $307M budget shortfall",
-      "sourceType": "news",
-      "url": "https://www.nbcbayarea.com/news/local/sf-mayor-prop-h-muni/4143886/",
-      "discoveryUrl": "https://www.nbcbayarea.com/news/local/sf-mayor-prop-h-muni/4143886/",
-      "discoverySource": "Anthropic web search",
-      "publisher": "NBC Bay Area",
-      "publishedAt": "2026-09-16",
-      "topic": "transit",
-      "summary": "Mayor urged voters to support parcel tax aimed at addressing Muni's $307 million budget shortfall. Warned that without passage, wait times could double and service could be cut by up to 30%, causing more traffic and gridlock that would stunt economic recovery.",
-      "confidence": 0.9
-    },
-    {
-      "id": "mayor-lurie-gets-6-appointments-to-the-youth-commission-they-re-all-from-private",
-      "title": "Mayor Lurie gets 6 appointments to the Youth Commission. They're all from private schools.",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/09/san-francisco-youth-commission-daniel-lurie-private-school/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-09-16",
-      "topic": "homelessness",
-      "summary": "Mayor Lurie's six San Francisco Youth Commission appointees all attend private schools, the first such slate since 2016-17.",
-      "confidence": 0.82,
-      "excerpt": "Nora Hylton served on the San Francisco Youth Commission for three years, from 2018 to 2021. The District 5 resident, who was appointed to the body by Mayor London Breed, knows the benefits private school brings: She attended Lick-Wilmerding High School, and then Yale University. But when she heard that all of the six appointees selected by Mayor Daniel Lurie to serve on the Youth Commission attended private school like her, she balked. “It’s important that the Youth Commission is getting as diverse an experience of being young in San Francisco as possible,” Hylton said. The role of mayoral appointees, she said, is “to make up any deficits in representation on the commission.” The city charter , in fact, stipulates that five of the mayor’s appointees must be “from underrepresented communities.” “Going to private high school speaks to some kind of experience of privilege, even if you’re on financial aid,” she said. The San Francisco Youth Commission is made up of 17 members who are between the ages of 12 and 23. Each of the 11 city supervisors gets to appoint one member, and the mayor gets to appoint six. The commission is not wholly symbolic: The Board of Supervisors is required by the city charter to seek the Youth Commission’s input on any matters that affect children and youth. Its members helped implement the Free Muni for Youth program, which was expanded to all people 18 and under in 2021 , and worked with community groups and supervisors to vote on closing juvenile hall in 2019. (Supervisors approved the closure, but juvenile hall is still open.) Lurie’s appointees were sworn in on Sept. 9. He had a sufficient number of public school youth to pick from: Of the 12 applicants recommended by Youth Commission staff to the mayor’s office this year, three attend pub...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-s-statement-on-continuing-work-to-fix-san-francisco-s-broken-permitt",
-      "title": "Mayor Lurie’s Statement on Continuing Work to Fix San Francisco’s Broken Permitting System | SF.gov",
-      "sourceType": "official",
-      "url": "https://www.sf.gov/news-mayor-luries-statement-on-continuing-work-to-fix-san-franciscos-broken-permitting-system",
-      "publishedAt": "2026-09-15",
-      "topic": "economy",
-      "summary": "Follows the Board of Supervisors approving an extension of the OpenGov contract supporting the transformation of San Francisco’s permitting system.",
-      "confidence": 0.9,
-      "excerpt": "news Mayor Lurie’s Statement on Continuing Work to Fix San Francisco’s Broken Permitting System Office of the Mayor Follows the Board of Supervisors approving an extension of the OpenGov contract supporting the transformation of San Francisco’s permitting system. September 15, 2026 “San Francisco’s broken permitting system has prevented small businesses from opening, stopped us from building housing, and held back our economic recovery. Under PermitSF, we’ve made permitting faster, easier, and more transparent—as of yesterday, 75% of building permits are available on the PermitSF portal so we can build new homes more quickly. But we&#x27;re just getting started. “Thanks to our partnership with the Board of Supervisors, we have come together on a contract extension that will help us build on this progress and deliver even better results for San Franciscans. I want to thank Supervisor Stephen Sherrill for his leadership in fixing the permitting system for small business owners and homeowners across San Francisco. I also want to thank Supervisor Chyanne Chen for her partnership in getting this extension finalized. “Every hour we save a small business owner is another hour they can spend serving San Franciscans, and every hour we save a homeowner is one they can spend with their family instead of at the Permit Center. In the next phase of PermitSF, we will keep our foot on the accelerator so homes can break ground sooner, businesses can open their doors faster, and San Francisco&#x27;s recovery can continue moving forward.”",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "criminal-probe-of-newsom-expands-feds-name-lurie-s-wife-in-subpoenas-2026-09-12",
-      "title": "Criminal Probe of Newsom Expands; Feds Name Lurie's Wife in Subpoenas",
-      "sourceType": "news",
-      "url": "https://sfist.com/2026/09/12/criminal-probe-of-newsom-expands-feds-name-luries-wife-in-subpoenas/",
-      "discoveryUrl": "https://sfist.com/rss/",
-      "discoverySource": "SFist",
-      "publisher": "SFist",
-      "publishedAt": "2026-09-12",
-      "topic": "public_safety",
-      "summary": "Federal investigators are seeking six years' worth of records related to Gavin Newsom's travel, funding, and personal expenditures in an expanding criminal probe. Communications involving Rebecca Prowda — Newsom’s chief protocol officer and wife to Daniel Lurie — are among the requested files.",
-      "confidence": 0.8,
-      "excerpt": "SF Politics Criminal Probe of Newsom Expands; Feds Name Lurie&#x27;s Wife in Subpoenas By Zack Ruskin • September 12, 2026 · 12:53 PM PDT • 2 min read Photo Credit: Justin Sullivan /Getty Images X Facebook Copy link Federal investigators are seeking six years' worth of records related to Gavin Newsom's travel, funding, and personal expenditures in an expanding criminal probe. Communications involving Rebecca Prowda — Newsom’s chief protocol officer and wife to Daniel Lurie — are among the requested files. As the Standard reports , the subpoenas in question were issued earlier this month and cover a span of six years. The requests include materials related to the nonprofit California State Protocol Foundation, which underwrites Newsom's international travel, and correspondence between an inner circle of Newsom aides, advisers, and associates. That includes communications from Rebecca Prowda, who oversees Newsom's foreign travel. Wife to San Francisco Mayor Daniel Lurie, Prowda declined to comment when reached by the Standard. We now have clarity on the documents being targeted by the ongoing federal investigation, which Newsom first acknowledged was underway in June, as SFist previously reported . Per a subpoena signed by Assistant US Attorney Michael D. Anderson, the requests concern \"a criminal investigation pending in the Eastern District of California.” Newsom's office has decried the federal probe as a bad-faith witch hunt aimed at derailing his potential future run for president while stressing that no crimes have been committed to merit the investigation. In a statement, Newsom's office lambasted the probe as a vindictive move by the Trump administration: “Governor Newsom went after the king — and as he warned in June, the tyrant is now coming after everyone ar...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "san-francisco-mayor-daniel-lurie-declares-rent-emergency-amid-rising-costs-abc7-",
-      "title": "San Francisco Mayor Daniel Lurie declares rent emergency amid rising costs - ABC7 Bay Area",
-      "sourceType": "news",
-      "url": "https://www.google-analytics.com/analytics.js",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWZldENKczR6TGQtN01lVjAwX29nbmtEVW90WHB6OU5rY19ZMWI1d2dPcDJ0UDJQTjhwdUwxVDBqbFJFTDcxRXJvaGlJYmNacjZHWTNIa3Q0TGlOdUIybGRlUzhJbWxpdUswWmFWVi0teFpZeUpFb1BHbWhUN3VBN2pLb2ZxaWZwNXh5cFA4czFGSHpmWjExWG5ocjItaHJ4cEd6dHlMX1VaU2dsQnhJ0gG0AUFVX3lxTE1RM0FJYTNZWDRHWFp2Wjk2N2psQkt2eWdsYVlKd3FiVHc5YVZEb0RaZHN3dmdEZXFlbENLVEZTSEVVd2FwN0tpdTN4OFdaT05aNjI2NHR2UFZJTEpJM3h2ZGNjTHRmQjBnZ3V6TVY0YmJTMVpMcnJtRlNBcm1TUkhpUHNfSjk2SWRQSXNYNG5tZHJiZC04MmdvTXpyODQ1WnJNNW5hU2VjTVltWFhJSlBRZkFMQw?oc=5",
-      "discoverySource": "Google News",
-      "publishedAt": "2026-09-11",
-      "topic": "housing",
-      "summary": "(function(){var aa=function(a){var b=0;return function(){return b >4);g!==64&&(c+=String.fromCharCode(f >2),h!==64&&(c+=String.fromCharCode(g =0&&(a[a.length-1]=\"\");a=a.join(\"/\");break;case \"query\":a=a.search.replace(\"?\",\"\");break;case \"extension\":a=a.pathname.split(\".\");a=a.length>1?a[a.length-1]:\"\";a=a.split(\"/\")[0];break;case \"fragment\":a=a.hash.replace(\"#\",\"\");break;default:a=a&&a.href}return a}function L(a){retu",
-      "confidence": 0.8,
-      "resolvedFrom": "google_news",
-      "excerpt": "(function(){var aa=function(a){var b=0;return function(){return b >4);g!==64&&(c+=String.fromCharCode(f >2),h!==64&&(c+=String.fromCharCode(g =0&&(a[a.length-1]=\"\");a=a.join(\"/\");break;case \"query\":a=a.search.replace(\"?\",\"\");break;case \"extension\":a=a.pathname.split(\".\");a=a.length>1?a[a.length-1]:\"\";a=a.split(\"/\")[0];break;case \"fragment\":a=a.hash.replace(\"#\",\"\");break;default:a=a&&a.href}return a}function L(a){return a?a.replace(\":\",\"\").toLowerCase():\"\"}var N={},O=0; function P(a){var b=N[a];if(!b){b=E.createElement(\"a\");a&&(b.href=a);var c=b.pathname;c[0]!==\"/\"&&(a||y(1),c=\"/\"+c);var d=b.hostname.replace(J,\"\");b={href:b.href,protocol:b.protocol,host:b.host,hostname:d,pathname:c,search:b.search,hash:b.hash,port:b.port};O =0||l&&h[k].indexOf(m)>=0){h=!0;break a}h=!1}h&&(h=g.placement,h===void 0&&(h=g.fragment?2:1),h===b&&z(e,g.callback()))}return e}function S(){var a=G(),b=a.gl;b&&b.decorators||(b={decorators:[]},a.gl=b);return b};var V=[];function W(a){return V[a]===void 0?!1:V[a]};var ja=/(.*?)\\*(.*?)\\*(.*)/,ka=/([^?#]+)(\\?[^#]*)?(#.*)?/;function X(a){if(a=ka.exec(a))return{g:a[1],query:a[2],fragment:a[3]}}function Y(a){return new RegExp(\"(.*?)(^|&)\"+a+\"=([^&]*)&?(.*)\")} function Z(a){var b=[],c;for(c in a)if(a.hasOwnProperty(c)){var d=a[c];if(d!==void 0&&d===d&&d!==null&&d.toString()!==\"[object Object]\"){b.push(c);var e=b,f=e.push;d=String(d);t=t||u();w=w||r();for(var g=[],h=0;h >2;k=(k&3) >4;n=(n&15) >6;v&=63;l||(v=64,m||(n=64));g.push(t[ta],t[k],t[n],t[v])}f.call(e,g.join(\"\"))}}a=b.join(\"*\");return[\"1\",la(a),a].join(\"*\")} function la(a,b){a=[F.userAgent,(new Date).getTimezoneOffset(),F.userLanguage||F.language,Math.floor((new Date(Date.now())).getTime()/60/1E3)-(b===void 0?0:b),a].join(\"*\");if(!(b=Q)){b=Array(256);for(var c=0;c >>1^3988292384:d>>>1;b[c]=d}}Q=b;...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-endorses-manny-yekutiel-theo-ellington-in-s-f-supervisor-races-2026-",
-      "title": "Mayor Lurie endorses Manny Yekutiel, Theo Ellington in S.F. supervisor races",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/09/daniel-lurie-manny-yekutiel-theo-ellington-endorsement/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-09-11",
-      "topic": "public_safety",
-      "summary": "Despite previously saying he would not make an endorsement, the mayor picked his favorites — and weighs in on 10 local ballot measures.",
-      "confidence": 0.82,
-      "excerpt": "Mayor Daniel Lurie today reversed his decision and weighed in on the only two contested supervisor races on the November ballot: He endorsed District 8 candidate Manny Yekutiel, the owner of his namesake cafe, and District 10 candidate Theo Ellington, a lobbyist and the director of the Ruth Williams Opera House. He initially said he would stay out of both races. Both candidates are moderates, and would help the mayor retain a solid majority on the Board of Supervisors. Lurie’s endorsement could help both Yekutiel and Ellington significantly: The mayor is popular, and voters in June approved every candidate he endorsed and voted alongside the mayor on every ballot measure. A political action committee run by Lurie’s allies also spent significantly in the June races, and has the money to do so again before November. The endorsement of Yekutiel is noteworthy: The District 8 candidate faces an allegation of sexual assault from political activist Brad Chapin. Chapin says Yekutiel assaulted him at a house party in 2020 by squeezing his testicles to the point where it hurt, and trying to penetrate him with a finger. Yekutiel has denied the allegations, and has thus far been relatively politically unscathed: Only three politicians have pulled their endorsements of him, and on August 26, Yekutiel secured the endorsement of the San Francisco Democratic Party at a contentious meeting. Lurie addressed the allegation in July, when he said he had no plans to endorse in either District 8 or District 10, the only districts with competitive races this cycle. “As mayor, I take all allegations of sexual assault incredibly seriously,” Lurie told the San Francisco Standard on July 2. “I don’t have all the information, but the [San Francisco Police Department] is doing their investigation...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "lurie-declares-rent-emergency-as-sf-housing-costs-surge-2026-09-10",
-      "title": "Lurie declares rent emergency as SF housing costs surge",
-      "sourceType": "news",
-      "url": "https://sfstandard.com/2026/09/10/lurie-declares-san-francisco-rent-emergency/",
-      "discoveryUrl": "https://sfstandard.com/2026/09/10/lurie-declares-san-francisco-rent-emergency/",
-      "discoverySource": "Anthropic web search",
-      "publisher": "SF Standard",
-      "publishedAt": "2026-09-10",
-      "topic": "public_safety",
-      "summary": "Rental prices have skyrocketed here more than anywhere else in the country in the last year.",
-      "confidence": 0.9,
-      "excerpt": "With housing scarce and the cost of renting an apartment skyrocketing, Mayor Daniel Lurie has declared a rent emergency Thursday. Lurie called for measures that would delay evictions, limit landlords’ ability to increase rents, and provide more funding for nonprofit lawyers representing tenants in eviction cases. “San Francisco is in a rent emergency,” Lurie said at a news conference at Alamo Square Park. “And as elected leaders in this city, we need to take action that meets the moment.” The emergency declaration itself is largely a symbolic gesture. But it could establish Lurie’s housing agenda as a priority. Lurie similarly campaigned in 2024 on a promise to declare an emergency in response to the city’s fentanyl and opioid crisis. “Today, most San Franciscans feel our city is finally moving in the right direction, but many are also asking whether they can still afford to live here,” Lurie said in a statement. “Today, we are taking action to tackle San Francisco’s rent emergency head-on and help San Franciscans stay in their homes.” Among the ideas the mayor supports is a proposal by Supervisor Jackie Fielder to block landlords from evicting tenants who owe less than a month’s rent. He also wants $3 million to pay for lawyers to represent 400 households facing eviction proceedings, an additional $3,000 to be paid to tenants displaced by the Ellis Act, and other protective measures. More than 1,000 eviction notices have been filed this year in San Francisco, putting it on pace for the most in nearly a decade, Lurie’s office said. Rent increases in rent-controlled apartments would be capped at 10% per year for banked rent under proposed legislation from Supervisor Danny Sauter that Lurie supports. Banked rent refers to the practice of landlords who delay raising the...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "lurie-declares-rent-emergency-as-s-f-rents-spike-due-to-ai-boom-2026-09-10",
-      "title": "Lurie declares ‘rent emergency’ as S.F. rents spike due to AI boom",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/09/sf-rent-emergency-sf-lurie-tenants-ai-boom/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-09-10",
-      "topic": "economy",
-      "summary": "Mayor Lurie wants the city's leaders to do something about rapidly rising rents. But a tenant advocate says current efforts are incomplete.",
-      "confidence": 0.82,
-      "excerpt": "Mayor Daniel Lurie declared the large spike in rent prices over the past year an “emergency” on Thursday, presenting a suite of measures intended to help tenants stay housed. His move comes amid rising concerns about displacement among San Franciscans, over two-thirds of whom are renters. Driven by the AI boom, median rents in San Francisco have soared by 26 percent and eviction notices are up 44 percent over the past year. Observers are predicting that prices could balloon even more after major AI companies go public over the next few years, minting hundreds of multi-millionaires overnight. “Rising rents are making it harder for the people who have built their lives here to stay here,” Lurie said at a press conference in Alamo Square Park. “That is why today we are taking the urgent action to tackle the rent emergency head-on and help San Franciscans stay in their homes.” While “affordability” has long been the byword of San Francisco politicians, the measures discussed today were more about stabilization — providing for tenants who already reside in San Francisco, rather than those who may at some future time. Lurie plans to introduce legislation increasing the amount that tenants may receive if they are displaced by Ellis Act evictions by 25 percent. Those evictions, intended to allow landlords to get out of the rental business and take their properties off the rental market, are sometimes abused by landlords hoping to turn units into more lucrative condos or tenancies-in-common. Lurie also announced plans to give an additional $3 million to the city’s Tenant Right to Counsel program, which provides tenants facing eviction with free legal representation. Lurie is not the only politician working on the issue. He also highlighted legislation sponsored by others, inc...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-will-indefinitely-continue-90-day-strategy-to-clean-up-mission-bart-",
-      "title": "Mayor Lurie will indefinitely continue ‘90 day strategy’ to clean up Mission BART plazas",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/09/mayor-lurie-will-indefinitely-continue-90-day-strategy-to-clean-up-mission-bart-plazas/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-09-04",
-      "topic": "homelessness",
-      "summary": "Multiple city agencies have worked together over the last 90 days at the Mission BART plazas. Neighbors say that results are too inconsistent.",
-      "confidence": 0.82,
-      "excerpt": "This is part of our ongoing coverage of 16th and Mission . Click here for a dashboard of crime statistics updated daily, and read an archive of past coverage here . San Francisco city officials admit there is no quick fix to what has become an intractable problem of illegal drug use and street fencing at the Mission District’s BART plazas. But, they said this week, the city is doubling down on trying to uproot it. Mayor Daniel Lurie in June announced a “90-day strategy” for the the 16th Street and 24th Street BART plazas , and a spokesperson for the Office of Economic and Workforce Development, which is coordinating a multi-agency push on the plazas, confirmed on Thursday that the plan will continue indefinitely. “While the early results of the 90-day strategy are promising, we know our work is far from finished,” read a statement from the Office of Economic and Workforce Development. &#8220;The City is continuing the coordinated work launched as part of the 90-day strategy, and there is no set end date for this next phase at this time.” Coordinated city efforts to crack down on vending and drug use around 16th Street began in March last year with the arrival of a giant San Francisco Police Department “ mobile command unit ” parked on the BART plaza. Since then, the city has deployed police raids , set up “family-friendly” pop-up markets , contracted with private firms to hire street workers to discourage loitering, promised to boost police presence , and held town halls with multiple city departments to address neighbors’ concerns. Mission Local covered the first 100 days of the 2025 crackdown on 16th Street , and continues to report on conditions around the plazas. The latest strategy leans heavily on many of the same approaches that have been tried before, and cit...",
       "scrapeStatus": "scraped"
     }
   ],
@@ -1959,7 +1956,7 @@
         "san-francisco-doubles-affordable-housing-fund-to-125m-annually-2026-05-19"
       ],
       "aiConfidence": 0.88,
-      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 201 versus baseline 696.",
+      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 200 versus baseline 696.",
       "reviewStatus": "approved",
       "linkedMetricIds": [
         "housing-units-proposed-in-issued-permits"
@@ -2091,7 +2088,7 @@
       "observations": [],
       "datasetId": "vw6y-z8j6",
       "methodology": "DataSF 311 Cases filtered to service_name = Encampments",
-      "lastRefreshed": "2026-12-13T13:34:24.832Z"
+      "lastRefreshed": "2026-12-16T11:47:31.595Z"
     },
     {
       "id": "homeless-shelter-waitlist",
@@ -2110,7 +2107,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "Needs a verified recurring public HSH shelter/waitlist dataset with stable API fields",
-      "lastRefreshed": "2026-12-13T13:34:24.832Z"
+      "lastRefreshed": "2026-12-16T11:47:31.595Z"
     },
     {
       "id": "overdose-related-911-responses",
@@ -2211,7 +2208,7 @@
       ],
       "status": "active",
       "methodology": "DataSF Overdose-Related 911 Responses by Emergency Medical Services",
-      "lastRefreshed": "2026-12-13T13:34:24.832Z",
+      "lastRefreshed": "2026-12-16T11:47:31.595Z",
       "evidenceSourceIds": [
         "datasf-overdose-related-911-responses"
       ]
@@ -2262,7 +2259,7 @@
       ],
       "datasetId": "ubf6-e57x",
       "methodology": "DataSF San Francisco Department of Public Health Substance Use Services",
-      "lastRefreshed": "2026-12-13T13:34:24.832Z"
+      "lastRefreshed": "2026-12-16T11:47:31.595Z"
     },
     {
       "id": "housing-permits-issued",
@@ -2277,7 +2274,7 @@
       ],
       "status": "active",
       "baseline": 1422,
-      "latest": 330,
+      "latest": 355,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2373,12 +2370,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 330
+          "value": 355
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits, deduplicated by permit_number for issued residential proposed_use records",
-      "lastRefreshed": "2026-12-13T13:34:24.832Z"
+      "lastRefreshed": "2026-12-16T11:47:31.595Z"
     },
     {
       "id": "housing-units-proposed-in-issued-permits",
@@ -2393,7 +2390,7 @@
       ],
       "status": "active",
       "baseline": 696,
-      "latest": 201,
+      "latest": 200,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2489,12 +2486,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 201
+          "value": 200
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits proposed_units minus existing_units for issued residential permits, deduplicated by permit_number",
-      "lastRefreshed": "2026-12-13T13:34:24.832Z"
+      "lastRefreshed": "2026-12-16T11:47:31.595Z"
     },
     {
       "id": "downtown-office-vacancy-rate",
@@ -2513,7 +2510,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "SF.gov Office Vacancy Rate identifies a public downtown recovery indicator, but its stable DataSF API endpoint still needs schema verification",
-      "lastRefreshed": "2026-12-13T13:34:24.832Z"
+      "lastRefreshed": "2026-12-16T11:47:31.595Z"
     }
   ],
   "topics": [
@@ -2640,14 +2637,14 @@
       "selectionMethod": "fallback"
     },
     {
-      "id": "mayor-lurie-expands-city-x27-s-shelter-capacity-to-ensure-san-franciscans-can-sl",
-      "headline": "Mayor Lurie Expands City&#x27;s Shelter Capacity to Ensure San Franciscans Can Sleep Inside During El Nino Storm Season | SF.gov",
-      "url": "https://www.sf.gov/news-mayor-lurie-expands-citys-shelter-capacity-to-ensure-san-franciscans-can-sleep-inside-during-el-nino-storm-season/",
-      "publishedAt": "2026-11-23",
-      "publisher": "SF.gov",
+      "id": "mayor-lurie-wants-voters-to-rejigger-homeless-spending-mandates-2026-12-15",
+      "headline": "Mayor Lurie wants voters to rejigger homeless-spending mandates",
+      "url": "https://missionlocal.org/2026/12/san-francisco-homeless-fund-proposal-proposition-c/",
+      "publishedAt": "2026-12-15",
+      "publisher": "Mission Local",
       "topic": "homelessness",
-      "whyItMatters": "Interfaith Winter Shelter Program Creates Space for up to 80 People Every Night; Continues Mayor Lurie’s Work to Address Homelessness and Behavioral Health, Prepare San Francisco for El Niño",
-      "sourceId": "mayor-lurie-expands-city-x27-s-shelter-capacity-to-ensure-san-franciscans-can-sl",
+      "whyItMatters": "San Francisco voted to create a fund to address homelessness in 2018. Now, Mayor Lurie wants voters to change how that fund is spent.",
+      "sourceId": "mayor-lurie-wants-voters-to-rejigger-homeless-spending-mandates-2026-12-15",
       "selectionMethod": "fallback"
     }
   ],
