@@ -4,7 +4,7 @@
     "role": "Mayor of San Francisco",
     "jurisdiction": "San Francisco, California",
     "trackingSince": "2025-01-08",
-    "lastUpdated": "2026-12-16T11:47:31.757Z",
+    "lastUpdated": "2026-12-19T05:24:47.959Z",
     "trackingMode": "balanced",
     "dataPolicy": "Uses balanced source collection plus public San Francisco datasets only. No approval ratings and no fabricated metric, status, or progress values."
   },
@@ -242,6 +242,36 @@
       "scrapeStatus": "scraped"
     },
     {
+      "id": "mayor-lurie-uses-vanity-statistic-for-traffic-deaths-safety-advocate-says-2026-1",
+      "title": "Mayor Lurie uses ‘vanity statistic’ for traffic deaths, safety advocate says",
+      "sourceType": "news",
+      "url": "https://missionlocal.org/2026/12/sf-traffic-deaths-increase-among-vulnerable-road-users-in-2026/",
+      "discoveryUrl": "https://missionlocal.org/feed/",
+      "discoverySource": "Mission Local",
+      "publisher": "Mission Local",
+      "publishedAt": "2026-12-18",
+      "topic": "public_safety",
+      "summary": "Mayor Lurie celebrates drop in traffic deaths but safety advocate says the city needs honesty to move street safety conversation forward",
+      "confidence": 0.82,
+      "excerpt": "Mayor Daniel Lurie celebrated a drop in traffic fatalities on Wednesday, but a street-safety advocate says the data he’s referencing doesn’t paint the full picture. A year after launching his initiative to improve street safety, Lurie announced a 36% drop in traffic fatalities. There were 33 traffic deaths from January to October in 2024, compared with 21 deaths to date this year, according to city data . But Robin Pam, the San Francisco director of Streets For All, a transportation advocacy group, said the figure leaves a false impression. She said the mayor is comparing the first 10 months of 2024 &#8212; an outlier year that had the highest number of traffic deaths in five years — with the same time frame in 2026. We're more than halfway to our goal! Donate today — keep us free “To selectively show that particular comparison is just a misleading way to represent what's actually going on,” she said. “It's a vanity statistic.” A more accurate representation, she said, would be to zoom in on traffic fatalities of vulnerable road users &#8212; people walking, biking or riding a standup powered device &#8212; over the last five years. That figure shows that the city’s traffic fatalities involving vulnerable road users increased by 36% from January to October, according to DataSF , with 14 deaths in 2021 and 19 in 2026. But if you look at overall fatalities, the total number of deaths decreased 13%, from 24 in 2021 to 21 this year, from January to October. Lurie said traffic fatalities dropped 36% during his tenure. But he didn’t take office until January 2025. Let’s compare those numbers. There were 21 or 22 deaths in the first 10 months of 2025, depending on the data set. There has been 21 deaths so far this year. So that’s either a 5% decrease or no change. For vulne...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "interview-mayor-lurie-says-ai-firms-can-t-repeat-2010s-tech-playbook-2026-12-17",
+      "title": "Interview: Mayor Lurie says AI firms can't repeat 2010s tech playbook",
+      "sourceType": "news",
+      "url": "https://missionlocal.org/2026/12/mayor-daniel-lurie-interview-housing-ai-tech/",
+      "discoveryUrl": "https://missionlocal.org/feed/",
+      "discoverySource": "Mission Local",
+      "publisher": "Mission Local",
+      "publishedAt": "2026-12-17",
+      "topic": "homelessness",
+      "summary": "In a sit-down nearly two years into his term, Mayor Lurie says AI companies need to not repeat the 2010s tech playbook.",
+      "confidence": 0.82,
+      "excerpt": "Yes, Mayor Daniel Lurie wants San Francisco to be the “the home of AI” — so long as those AI companies open up their pocketbooks. “They got to be part of the solution here in San Francisco,” Lurie said in a 30-minute sit-down interview with Mission Local on Dec. 10. He criticized tech companies in the 2010s that were “heads down, had their own cafeterias, didn't go shop at local restaurants, didn't support local business. And then when things got tough, they took off.” We're more than halfway to our goal! Donate today — keep us free Lurie said that, in some ways, the companies have already gotten involved, pointing to the $500,000 contributions that Anthropic and OpenAI each made to support Proposition H , a parcel tax to fund Muni that passed with 74% of the vote in November. “I went and I said, &#8216;We need a thriving transit system.' And they all signed up for that,” Lurie said. Part of an ongoing series 16th and Mission Our running coverage of the plaza and the blocks around it. Daily arrest dashboard → All coverage → He is in talks with AI companies to give even more. Though the mayor says he would love to see contributions to transit, schools and arts and culture, he has a clear top choice for where the money should go: Housing. San Francisco Mayor Daniel Lurie speaks with Mission Local reporter Io Yeh Gilman. Photo by Andres Jimenez Larios San Francisco is one of the most unaffordable cities in the world, and the problem is only worsening: Rents in San Francisco skyrocketed 22% this year, driven in large part by the AI boom. Last week, Anthropic and OpenAI announced plans to put $240 million toward building more housing in San Francisco. Most of the money will provide loans to projects that are waiting to break ground. Silicon Valley has promised money to ho...",
+      "scrapeStatus": "scraped"
+    },
+    {
       "id": "s-f-supervisor-asks-to-divert-12-8m-toward-homeless-families-mission-local-2026-",
       "title": "S.F. supervisor asks to divert $12.8M toward homeless families - Mission Local",
       "sourceType": "news",
@@ -403,6 +433,21 @@
       "summary": "City Reaches Lease Agreement with GLBT Historical Society for Castro Museum, Supported by Local and State Investments; Builds on Mayor Lurie’s Work to Support and Celebrate San Francisco’s LGBTQ+ Community",
       "confidence": 0.9,
       "excerpt": "news Mayor Lurie, President Mandelman Advance Permanent Home for San Francisco&#x27;s LGBTQ+ History Museum Office of the Mayor City Reaches Lease Agreement with GLBT Historical Society for Castro Museum, Supported by Local and State Investments; Builds on Mayor Lurie’s Work to Support and Celebrate San Francisco’s LGBTQ+ Community December 8, 2026 SAN FRANCISCO – Mayor Daniel Lurie and Board of Supervisors President Rafael Mandelman today announced an agreement with the GLBT Historical Society to establish a permanent home for the society’s LGBTQ+ history museum at 2282 Market Street in the Castro. The lease and operating agreement, which will be submitted to the Board of Supervisors for approval, provides for an initial seven-year term, with two five-year extension options, for a total of up to 17 years. If the society meets the performance benchmarks outlined in the agreement, it will have the option to purchase the property for $1. The agreement secures a long-term home for the museum on the building’s second floor, providing dedicated space to preserve and share the stories, struggles, triumphs, and contributions of LGBTQ+ communities to the neighborhood that has played a defining role in LGBTQ+ history and culture. The museum’s permanent home advances Mayor Lurie’s work to support and celebrate San Francisco’s LGBTQ+ community. Earlier this year, the mayor signed legislation expanding the landmark designation for the site of the Compton’s Cafeteria Riot, fortifying the city’s recognition of a defining moment in the fight for transgender rights. In this year’s budget, Mayor Lurie maintained funding for LGBTQ+ community-based organizations and services for San Franciscans living with HIV and AIDS , while closing a $642 million deficit driven by hundreds of millio...",
+      "scrapeStatus": "scraped"
+    },
+    {
+      "id": "mayor-lurie-and-first-lady-prowda-announce-citywide-day-of-service-san-francisco",
+      "title": "Mayor Lurie and First Lady Prowda Announce Citywide Day of Service - San Francisco Recreation and Parks (.gov)",
+      "sourceType": "news",
+      "url": "https://www.google-analytics.com/analytics.js",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02WVZyQXp2bHVCVWRSSDA2aFNQWkM1SkhPQzBxTmFNTFlsSHpoR0FQUkViVWRQclVkWmpEQlVNMHpxYUhVZnRjLXUxcmtUQ2hEZ0ZpSUg2N2FIa3E4LWhZ?oc=5",
+      "discoverySource": "Google News",
+      "publishedAt": "2026-12-07",
+      "topic": "housing",
+      "summary": "(function(){var aa=function(a){var b=0;return function(){return b >4);g!==64&&(c+=String.fromCharCode(f >2),h!==64&&(c+=String.fromCharCode(g =0&&(a[a.length-1]=\"\");a=a.join(\"/\");break;case \"query\":a=a.search.replace(\"?\",\"\");break;case \"extension\":a=a.pathname.split(\".\");a=a.length>1?a[a.length-1]:\"\";a=a.split(\"/\")[0];break;case \"fragment\":a=a.hash.replace(\"#\",\"\");break;default:a=a&&a.href}return a}function L(a){retu",
+      "confidence": 0.8,
+      "resolvedFrom": "google_news",
+      "excerpt": "(function(){var aa=function(a){var b=0;return function(){return b >4);g!==64&&(c+=String.fromCharCode(f >2),h!==64&&(c+=String.fromCharCode(g =0&&(a[a.length-1]=\"\");a=a.join(\"/\");break;case \"query\":a=a.search.replace(\"?\",\"\");break;case \"extension\":a=a.pathname.split(\".\");a=a.length>1?a[a.length-1]:\"\";a=a.split(\"/\")[0];break;case \"fragment\":a=a.hash.replace(\"#\",\"\");break;default:a=a&&a.href}return a}function L(a){return a?a.replace(\":\",\"\").toLowerCase():\"\"}var N={},O=0; function P(a){var b=N[a];if(!b){b=E.createElement(\"a\");a&&(b.href=a);var c=b.pathname;c[0]!==\"/\"&&(a||y(1),c=\"/\"+c);var d=b.hostname.replace(J,\"\");b={href:b.href,protocol:b.protocol,host:b.host,hostname:d,pathname:c,search:b.search,hash:b.hash,port:b.port};O =0||l&&h[k].indexOf(m)>=0){h=!0;break a}h=!1}h&&(h=g.placement,h===void 0&&(h=g.fragment?2:1),h===b&&z(e,g.callback()))}return e}function S(){var a=G(),b=a.gl;b&&b.decorators||(b={decorators:[]},a.gl=b);return b};var V=[];function W(a){return V[a]===void 0?!1:V[a]};var ja=/(.*?)\\*(.*?)\\*(.*)/,ka=/([^?#]+)(\\?[^#]*)?(#.*)?/;function X(a){if(a=ka.exec(a))return{g:a[1],query:a[2],fragment:a[3]}}function Y(a){return new RegExp(\"(.*?)(^|&)\"+a+\"=([^&]*)&?(.*)\")} function Z(a){var b=[],c;for(c in a)if(a.hasOwnProperty(c)){var d=a[c];if(d!==void 0&&d===d&&d!==null&&d.toString()!==\"[object Object]\"){b.push(c);var e=b,f=e.push;d=String(d);t=t||u();w=w||r();for(var g=[],h=0;h >2;k=(k&3) >4;n=(n&15) >6;v&=63;l||(v=64,m||(n=64));g.push(t[ta],t[k],t[n],t[v])}f.call(e,g.join(\"\"))}}a=b.join(\"*\");return[\"1\",la(a),a].join(\"*\")} function la(a,b){a=[F.userAgent,(new Date).getTimezoneOffset(),F.userLanguage||F.language,Math.floor((new Date(Date.now())).getTime()/60/1E3)-(b===void 0?0:b),a].join(\"*\");if(!(b=Q)){b=Array(256);for(var c=0;c >>1^3988292384:d>>>1;b[c]=d}}Q=b;...",
       "scrapeStatus": "scraped"
     },
     {
@@ -1568,48 +1613,6 @@
       "confidence": 0.82,
       "excerpt": "Mayor Daniel Lurie’s package of three charter measures are the most expensive issues on the ballot, according to new campaign finance filings released Thursday. The mayor’s committee pushing the three measures , “Clean Up City Hall,” has raised over $11 million so far. That is more than all the other local ballot measures combined this cycle, and comes from a host of wealthy donors , including several billionaires. The three measures — Propositions D, E, and F — would make it harder to put measures on the ballot (Prop. D), give the city administrator more authority over the city’s contracts (Prop. E) and expand mayoral power (Prop. F). Much of that money, $4.5 million, was already spent gathering signatures to qualify the measures. But a chunk of the rest is likely to be spent on advertising to tout the measures’ benefits far and wide; already, since July, the committee has spent $928,281 on digital ads . It has some $3.5 million cash on hand. The three measures follow previous attempts to amend San Francisco's charter. In 2024, a proposed measure that would have expanded mayoral powers and overhauled the city’s commissions raised over $9 million, and failed spectacularly . That measure was backed by the political advocacy group then known as TogetherSF (and now SF Blueprint ), then-mayoral candidate Mark Farrell and billionaire Michael Moritz , who spent heavily on the measure. These new proposals, put forward by Mayor Lurie along with Board of Supervisors President Rafael Mandelman, are based on a report from SPUR , an urbanist think tank. Opposition to the measures is limited: There is one committee registered against Prop. D, the measure that would raise the city’s signature threshold for qualifying a measure from two percent of the electorate to eight percent. T...",
       "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-s-f-officials-call-for-feds-to-release-ho-yin-mo-state-aide-detained",
-      "title": "Mayor Lurie, S.F. officials call for feds to release Ho Yin Mo, state aide detained by ICE",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/09/san-francisco-elected-officials-call-for-feds-to-release-ho-yin-mo-detained-assembly-legislative-aide/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-09-22",
-      "topic": "economy",
-      "summary": "Former Chinese-language TV anchor works for Assemblymember Catherine Stefani and previously served as field organizer for Mayor London Breed.",
-      "confidence": 0.82,
-      "excerpt": "Mayor Daniel Lurie, the entire Board of Supervisors, and San Francisco's state representatives have called for the release of Ho Yin Mo , a field representative for Assemblywoman Catherine Stefani, after he was detained on Sept. 17 at Las Vegas’ Harry Reid International Airport. All 11 city supervisors have signed a letter demanding his release. Mo “has been an especially important point of contact for San Francisco’s Chinese American communities, including residents who face language or cultural barriers when interacting with the government,” it read. Mayor Lurie also sent a statement to the Las Vegas Immigration Court in support of Mo's release from detention. &#8220;I respectfully ask the Court to consider Ho Yin’s longstanding ties to the Bay Area, his employment with the California State Assembly, his service to San Francisco and the many people who rely on him when considering his request for release,&#8221; Lurie said. &#8220;I hope he will be given the opportunity to return to his home, his work, and his community.&#8221; Sen. Scott Wiener and Assemblymember Matt Haney echoed those calls. The Department of Homeland Security said in a statement that Mo had overstayed his visa. Sources familiar with the Hong Kong community said it is likely he is covered by Deferred Enforced Departure, which is not an immigration status, but a Biden-era presidential directive that allows eligible Hong Kong residents to work in America and protects them from deportation through Feb. 5, 2027. The department did not immediately answer a question about that directive. You're using an ad blocker . That's OK. Mission Local is a nonprofit newsroom. We rely on readers to support our free reporting. Subscribe to our free newsletter and support us a better way. Pick at least one newslett...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "mayor-lurie-celebrates-new-state-law-to-stop-dangerous-sideshows-on-san-francisc",
-      "title": "Mayor Lurie Celebrates New State Law to Stop Dangerous Sideshows on San Francisco Streets | SF.gov",
-      "sourceType": "official",
-      "url": "https://www.sf.gov/news-mayor-lurie-celebrates-new-state-law-to-stop-dangerous-sideshows-on-san-francisco-streets/",
-      "publishedAt": "2026-09-21",
-      "topic": "public_safety",
-      "summary": "Mayor Lurie and Assemblymember Stefani’s Bill, Signed by Governor Newsom, Cracks Down on Dangerous Sideshows With Increased Accountability for Repeat Offenders; Follows Law Mayor Lurie Signed Last Year to Increase Fines for Sideshows as Crime Drops Again in 2026",
-      "confidence": 0.9,
-      "excerpt": "Mayor Lurie Celebrates New State Law to Stop Dangerous Sideshows on San Francisco Streets Office of the Mayor Mayor Lurie and Assemblymember Stefani’s Bill, Signed by Governor Newsom, Cracks Down on Dangerous Sideshows With Increased Accountability for Repeat Offenders; Follows Law Mayor Lurie Signed Last Year to Increase Fines for Sideshows as Crime Drops Again in 2026 September 21, 2026 SAN FRANCISCO – Mayor Daniel Lurie today celebrated the signing of AB 1588, strengthening tools for law enforcement to combat sideshows and street takeovers. The new law, authored by Assemblymember Catherine Stefani and sponsored by Mayor Lurie, will expand law enforcement’s authority to act and ensure accountability for repeat offenders. The legislation builds on Mayor Lurie’s work to keep San Franciscans safe on city streets. Last year, Mayor Lurie signed legislation introduced by District 3 Supervisor Danny Sauter to double fines for misdemeanor sideshow offenses. His Street Safety Initiative is bringing together city departments to keep pedestrians, drivers, cyclists, and transit riders safe. Crime is down in 2026, following a significant decrease last year, with car break-ins at 22-year lows. “Crime numbers are down across the city, but numbers don&#x27;t mean anything if San Franciscans don’t feel safe, and stopping sideshows will help both,” said Mayor Lurie . “With this new law, we are sending a clear message: Dangerous sideshows have no place in our neighborhoods, and we will use every tool available to stop them. I want to thank Assemblymember Stefani for her leadership and Governor Newsom for helping us give law enforcement the tools they need to keep San Franciscans and our streets safe.” “Sideshows are dangerous, reckless, and can turn deadly in an instant,” said Assemb...",
-      "scrapeStatus": "scraped"
-    },
-    {
-      "id": "meet-the-s-f-congressional-candidates-do-you-support-mayor-lurie-for-reelection-",
-      "title": "Meet the S.F. congressional candidates: Do you support Mayor Lurie for reelection?",
-      "sourceType": "news",
-      "url": "https://missionlocal.org/2026/09/meet-the-s-f-congressional-candidates-mayor-lurie-reelection/",
-      "discoveryUrl": "https://missionlocal.org/feed/",
-      "discoverySource": "Mission Local",
-      "publisher": "Mission Local",
-      "publishedAt": "2026-09-21",
-      "topic": "public_safety",
-      "summary": "This week’s question: How would you rate Daniel Lurie’s performance as mayor so far? Would you support him for reelection?",
-      "confidence": 0.82,
-      "excerpt": "Welcome back to our “Meet the Candidates” series, where the congressional candidates respond to a question in 100 words or less. Answers will be published every Monday. CA-11, the congressional district that Connie Chan and Scott Wiener are running to represent, includes most of San Francisco. Some southern neighborhoods (the Excelsior, Portola, Visitacion Valley and Ingleside) are a part of a neighboring district. What do the two San Francisco congressional candidates think of our mayor? That’s what we asked them this week. Whoever replaces Nancy Pelosi as the city’s representative will work with the mayor at times. Though Mayor Daniel Lurie is more ideologically aligned with Scott Wiener, he has not (yet) endorsed either candidate in the race. This week’s question: How would you rate Daniel Lurie’s performance as mayor so far? Would you support him for reelection? (The candidates are color coded based on the second question.) Mission Local color codes the answers to yes/no questions. A green background means the candidate answered yes, a red background means no, and a yellow background means that the candidate dodged the question. Answered yes Answered no Answered ambiguously Scott Wiener Job : San Francisco's State Senator Age : 56 Residency : Homeowner, moved to San Francisco in 1997 Transportation : Public transit and walking Education : Bachelor’s degree from Duke, law degree from Harvard Languages : English, Spanish Mayor Lurie is doing a phenomenal job shepherding our city’s strong recovery from the pandemic. The Mayor and I partner closely on street conditions and public safety, housing, and funding for Muni, BART, and Caltrain to prevent service cuts. The Mayor is an invaluable partner, and he has my support . When I get to Congress, I’ll continue to partne...",
-      "scrapeStatus": "scraped"
     }
   ],
   "promises": [
@@ -1956,7 +1959,7 @@
         "san-francisco-doubles-affordable-housing-fund-to-125m-annually-2026-05-19"
       ],
       "aiConfidence": 0.88,
-      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 200 versus baseline 696.",
+      "statusNote": "Housing funding and policy changes are underway, but permit-output metrics remain mixed: latest proposed units 207 versus baseline 696.",
       "reviewStatus": "approved",
       "linkedMetricIds": [
         "housing-units-proposed-in-issued-permits"
@@ -2088,7 +2091,7 @@
       "observations": [],
       "datasetId": "vw6y-z8j6",
       "methodology": "DataSF 311 Cases filtered to service_name = Encampments",
-      "lastRefreshed": "2026-12-16T11:47:31.595Z"
+      "lastRefreshed": "2026-12-19T05:24:47.846Z"
     },
     {
       "id": "homeless-shelter-waitlist",
@@ -2107,7 +2110,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "Needs a verified recurring public HSH shelter/waitlist dataset with stable API fields",
-      "lastRefreshed": "2026-12-16T11:47:31.595Z"
+      "lastRefreshed": "2026-12-19T05:24:47.846Z"
     },
     {
       "id": "overdose-related-911-responses",
@@ -2208,7 +2211,7 @@
       ],
       "status": "active",
       "methodology": "DataSF Overdose-Related 911 Responses by Emergency Medical Services",
-      "lastRefreshed": "2026-12-16T11:47:31.595Z",
+      "lastRefreshed": "2026-12-19T05:24:47.846Z",
       "evidenceSourceIds": [
         "datasf-overdose-related-911-responses"
       ]
@@ -2259,7 +2262,7 @@
       ],
       "datasetId": "ubf6-e57x",
       "methodology": "DataSF San Francisco Department of Public Health Substance Use Services",
-      "lastRefreshed": "2026-12-16T11:47:31.595Z"
+      "lastRefreshed": "2026-12-19T05:24:47.846Z"
     },
     {
       "id": "housing-permits-issued",
@@ -2274,7 +2277,7 @@
       ],
       "status": "active",
       "baseline": 1422,
-      "latest": 355,
+      "latest": 458,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2370,12 +2373,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 355
+          "value": 458
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits, deduplicated by permit_number for issued residential proposed_use records",
-      "lastRefreshed": "2026-12-16T11:47:31.595Z"
+      "lastRefreshed": "2026-12-19T05:24:47.846Z"
     },
     {
       "id": "housing-units-proposed-in-issued-permits",
@@ -2390,7 +2393,7 @@
       ],
       "status": "active",
       "baseline": 696,
-      "latest": 200,
+      "latest": 207,
       "observations": [
         {
           "date": "2025-01-01",
@@ -2486,12 +2489,12 @@
         },
         {
           "date": "2026-12-01",
-          "value": 200
+          "value": 207
         }
       ],
       "datasetId": "i98e-djp9",
       "methodology": "DataSF Building Permits proposed_units minus existing_units for issued residential permits, deduplicated by permit_number",
-      "lastRefreshed": "2026-12-16T11:47:31.595Z"
+      "lastRefreshed": "2026-12-19T05:24:47.846Z"
     },
     {
       "id": "downtown-office-vacancy-rate",
@@ -2510,7 +2513,7 @@
       "observations": [],
       "datasetId": null,
       "methodology": "SF.gov Office Vacancy Rate identifies a public downtown recovery indicator, but its stable DataSF API endpoint still needs schema verification",
-      "lastRefreshed": "2026-12-16T11:47:31.595Z"
+      "lastRefreshed": "2026-12-19T05:24:47.846Z"
     }
   ],
   "topics": [
